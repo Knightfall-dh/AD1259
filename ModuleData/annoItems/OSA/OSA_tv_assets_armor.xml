@@ -355,43 +355,43 @@
 		<ItemComponent>
 			<Armor body_armor="6" modifier_group="cloth_unarmoured" material_type="Cloth"/>
 		</ItemComponent>
-		<Flags Civilian="true"/>
+		<Flags Stealth="true" Civilian="true" UseTeamColor="false"/>
 	</Item>
 	<Item id="TV_battania_cloak_l2" name="{=osa_tv_battania_cloak_l2}[OSA] Highland Brown Plaid Cloak" mesh="TV_battania_cloak_l2" culture="Culture.neutral_culture" weight="4" appearance="1.5" Type="Cape" subtype="body_armor">
 		<ItemComponent>
 			<Armor body_armor="6" modifier_group="cloth_unarmoured" material_type="Cloth"/>
 		</ItemComponent>
-		<Flags Civilian="true"/>
+		<Flags Stealth="true" Civilian="true" UseTeamColor="false"/>
 	</Item>
 	<Item id="TV_battania_cloak_l3" name="{=osa_tv_battania_cloak_l3}[OSA] Highland Green Cloak" mesh="TV_battania_cloak_l3" culture="Culture.neutral_culture" weight="4" appearance="1.5" Type="Cape" subtype="body_armor">
 		<ItemComponent>
 			<Armor body_armor="6" modifier_group="cloth_unarmoured" material_type="Cloth"/>
 		</ItemComponent>
-		<Flags Civilian="true"/>
+		<Flags Stealth="true" Civilian="true" UseTeamColor="false"/>
 	</Item>
 	<Item id="TV_battania_cloak_m" name="{=osa_tv_battania_cloak_m}[OSA] Long Cape" mesh="TV_battania_cloak_m" culture="Culture.neutral_culture" weight="1.5" appearance="1.5" Type="Cape" subtype="body_armor">
 		<ItemComponent>
 			<Armor body_armor="7" modifier_group="cloth_unarmoured" material_type="Cloth"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true" Civilian="true"/>
+		<Flags Civilian="true" UseTeamColor="true"/>
 	</Item>
 	<Item id="TV_battania_cloak_m2" name="{=osa_tv_battania_cloak_m2}[OSA] Long Plaid Cape" mesh="TV_battania_cloak_m2" culture="Culture.neutral_culture" weight="1.5" appearance="1.5" Type="Cape" subtype="body_armor">
 		<ItemComponent>
 			<Armor body_armor="7" modifier_group="cloth_unarmoured" material_type="Cloth"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true" Civilian="true"/>
+		<Flags Civilian="true" UseTeamColor="true"/>
 	</Item>
 	<Item id="TV_battania_cloak_m3" name="{=osa_tv_battania_cloak_m3}[OSA] Long Striped Cape" mesh="TV_battania_cloak_m3" culture="Culture.neutral_culture" weight="1.5" appearance="1.5" Type="Cape" subtype="body_armor">
 		<ItemComponent>
 			<Armor body_armor="7" modifier_group="cloth_unarmoured" material_type="Cloth"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true" Civilian="true"/>
+		<Flags Civilian="true" UseTeamColor="true"/>
 	</Item>
 	<Item id="TV_battania_cloak_o" name="{=osa_tv_battania_cloak_o}[OSA] Cloth Cape" mesh="TV_battania_cloak_o" culture="Culture.neutral_culture" weight="1.5" appearance="1.5" Type="Cape" subtype="body_armor">
 		<ItemComponent>
 			<Armor body_armor="7" modifier_group="cloth_unarmoured" material_type="Cloth"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true" Civilian="true"/>
+		<Flags Civilian="true" Stealth="true" UseTeamColor="true"/>
 	</Item>
 	<Item id="TV_battania_cloak_o2" name="{=osa_tv_battania_cloak_o2}[OSA] Plaid Cloth Cape" mesh="TV_battania_cloak_o2" culture="Culture.neutral_culture" weight="1.5" appearance="1.5" Type="Cape" subtype="body_armor">
 		<ItemComponent>
@@ -823,7 +823,7 @@
 		<ItemComponent>
 			<Armor body_armor="7" modifier_group="cloth_unarmoured" material_type="Cloth"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true" Civilian="true"/>
+		<Flags Civilian="true" UseTeamColor="true"/>
 	</Item>
 	<Item id="TV_vlandia_shoulders_i" name="{=osa_tv_vlandia_shoulders_i}[OSA] Western Patterned Cape" mesh="TV_vlandia_shoulders_i" culture="Culture.neutral_culture" weight="1.5" appearance="1.5" Type="Cape" subtype="body_armor">
 		<ItemComponent>
@@ -1780,5 +1780,23 @@
 			<Armor body_armor="6" leg_armor="5" covers_body="true" modifier_group="cloth_unarmoured" material_type="Cloth" arm_armor="5"/>
 		</ItemComponent>
 		<Flags UseTeamColor="true" Civilian="true"/>
+	</Item>
+	<Item id="TV_vlandia_armor_v" name="{=osa_tv_vlandia_armor_v}Plated Leather Vest" mesh="TV_vlandia_armor_v" culture="Culture.vlandia" weight="8.6" appearance="1.6" Type="BodyArmor">
+		<ItemComponent>
+			<Armor body_armor="30" leg_armor="20" covers_body="true" modifier_group="leather" material_type="Leather" arm_armor="20" has_gender_variations="true"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
+	</Item>
+	<Item id="TV_vlandia_armor_w" name="{=osa_tv_vlandia_armor_w}Banded Leather Vest" mesh="TV_vlandia_armor_w" culture="Culture.vlandia" weight="8.6" appearance="1.6" Type="BodyArmor">
+		<ItemComponent>
+			<Armor body_armor="30" leg_armor="20" covers_body="true" modifier_group="leather" material_type="Leather" arm_armor="20" has_gender_variations="true"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
+	</Item>
+	<Item id="TV_vlandia_armor_x" name="{=osa_tv_vlandia_armor_x}Banded Leather over Mail" mesh="TV_vlandia_armor_x" culture="Culture.vlandia" weight="8.6" appearance="1.6" Type="BodyArmor">
+		<ItemComponent>
+			<Armor body_armor="52" leg_armor="27" covers_body="true" modifier_group="chain" material_type="Chainmail" arm_armor="27"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
 	</Item>
 </Items>

@@ -12,13 +12,13 @@
 		<ItemComponent>
 			<Armor body_armor="22" modifier_group="leather" material_type="Leather"/>
 		</ItemComponent>
-		<Flags Civilian="true" UseTeamColor="true"/>
+		<Flags Civilian="true" UseTeamColor="false"/>
 	</Item>
 	<Item id="leather_shoulder_b" name="{=osa_leather_shoulder_b}[OSA][Shoulders] Western Leather Shoulders (Plated)" mesh="ap_leather_shoulder_b" culture="Culture.neutral_culture" subtype="body_armor" weight="3.4" appearance="0.6" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="27" modifier_group="plate" material_type="Plate"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<!-- region Body Armors -->
 	<Item id="kaftan" name="{=osa_kaftan}[OSA] Northern Kaftan" mesh="ap_kaftan" culture="Culture.neutral_culture" weight="8.3" appearance="0.7" Type="BodyArmor">
@@ -79,13 +79,13 @@
 	</Item>
 	<Item id="southern_cone_helmet" name="{=osa_southern_cone_helmet}[OSA] Southern Open Pointed Skullcap" mesh="ap_southern_cone_helmet" culture="Culture.neutral_culture" weight="1.1" appearance="0.9" Type="HeadArmor">
 		<ItemComponent>
-			<Armor head_armor="57" body_armor="0" hair_cover_type="type2" beard_cover_type="type1" modifier_group="plate" material_type="Plate"/>
+			<Armor head_armor="57" body_armor="0" hair_cover_type="type2" beard_cover_type="type1" modifier_group="plate" material_type="Plate" arm_armor="12"/>
 		</ItemComponent>
 		<Flags UseTeamColor="true"/>
 	</Item>
 	<Item id="southern_heavy_helmet" name="{=osa_southern_heavy_helmet}[OSA] Southern Heavy Helmet" mesh="ap_southern_heavy_helmet" culture="Culture.neutral_culture" weight="1.2" appearance="0.9" Type="HeadArmor">
 		<ItemComponent>
-			<Armor head_armor="62" body_armor="15" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate"/>
+			<Armor head_armor="62" body_armor="15" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" arm_armor="30"/>
 		</ItemComponent>
 		<Flags UseTeamColor="true"/>
 	</Item>
@@ -97,31 +97,31 @@
 	</Item>
 	<Item id="saracen_helmet_c" name="{=osa_saracen_helmet_c}[OSA] Closed Southern Spiked Helmet" mesh="ap_saracen_helmet_c" culture="Culture.neutral_culture" weight="1.3" appearance="0.9" Type="HeadArmor">
 		<ItemComponent>
-			<Armor head_armor="47" body_armor="6" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate"/>
+			<Armor head_armor="47" body_armor="6" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" arm_armor="10"/>
 		</ItemComponent>
 		<Flags UseTeamColor="true"/>
 	</Item>
 	<Item id="southern_lord_helmet_a" name="{=osa_southern_lord_helmet_a}[OSA] Southern Spiked Lord Helmet Over Guarded Mail" mesh="ap_southern_lord_helmet_a" culture="Culture.neutral_culture" weight="3.5" appearance="0.9" Type="HeadArmor">
 		<ItemComponent>
-			<Armor head_armor="95" body_armor="25" hair_cover_type="all" beard_cover_type="type2" modifier_group="plate" material_type="Plate"/>
+			<Armor head_armor="95" body_armor="25" hair_cover_type="all" beard_cover_type="type2" modifier_group="plate" material_type="Plate" arm_armor="30"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="southern_lord_helmet_b" name="{=osa_southern_lord_helmet_b}[OSA] Southern Spiked Lord Helmet Over Mail" mesh="ap_southern_lord_helmet_b" culture="Culture.neutral_culture" weight="3.5" appearance="0.9" Type="HeadArmor">
 		<ItemComponent>
-			<Armor head_armor="95" body_armor="25" hair_cover_type="all" beard_cover_type="type2" modifier_group="plate" material_type="Plate"/>
+			<Armor head_armor="95" body_armor="25" hair_cover_type="all" beard_cover_type="type2" modifier_group="plate" material_type="Plate" arm_armor="30"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="southern_light_helmet_a" name="{=osa_southern_light_helmet_a}[OSA] Southern Closed Pointed Skullcap" mesh="ap_southern_light_helmet_a" culture="Culture.neutral_culture" weight="1.0" appearance="0.9" Type="HeadArmor">
 		<ItemComponent>
-			<Armor head_armor="48" body_armor="6" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate"/>
+			<Armor head_armor="48" body_armor="6" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" arm_armor="12"/>
 		</ItemComponent>
 		<Flags UseTeamColor="true"/>
 	</Item>
 	<Item id="saracen_helmet_d" name="{=osa_saracen_helmet_d}[OSA] Southern Vendel Helmet With Tuareg" mesh="ap_saracen_helmet_d" culture="Culture.neutral_culture" weight="1.6" appearance="0.9" Type="HeadArmor">
 		<ItemComponent>
-			<Armor head_armor="94" body_armor="0" hair_cover_type="all" beard_cover_type="none" modifier_group="plate" material_type="Plate"/>
+			<Armor head_armor="94" body_armor="0" hair_cover_type="all" beard_cover_type="none" modifier_group="plate" material_type="Plate" arm_armor="30"/>
 		</ItemComponent>
 		<Flags UseTeamColor="true"/>
 	</Item>
@@ -139,46 +139,46 @@
 	</Item>
 	<Item id="southern_heavy_helmet_with_feather" name="{=osa_southern_heavy_helmet_with_feather}[OSA] Southern Feathered Lord Helmet Over Mail" mesh="ap_southern_heavy_helmet_with_feather" culture="Culture.neutral_culture" weight="3.2" appearance="0.9" Type="HeadArmor">
 		<ItemComponent>
-			<Armor head_armor="94" body_armor="25" hair_cover_type="all" beard_cover_type="type2" modifier_group="plate" material_type="Plate"/>
+			<Armor head_armor="94" body_armor="25" hair_cover_type="all" beard_cover_type="type2" modifier_group="plate" material_type="Plate" arm_armor="30"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<!-- region Strugian Helmets -->
 	<Item id="sloven_hat" name="{=osa_sloven_hat}[OSA] Sloven Hat" mesh="ap_sloven_hat" culture="Culture.neutral_culture" weight="1.4" appearance="0.9" Type="HeadArmor">
 		<ItemComponent>
 			<Armor head_armor="16" body_armor="0" hair_cover_type="type2" beard_cover_type="none" modifier_group="cloth" material_type="Cloth"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags Civilian="true" UseTeamColor="true"/>
 	</Item>
 	<Item id="sloven_hat_a" name="{=osa_sloven_hat_a}[OSA] Rich Sloven Hat" mesh="ap_sloven_hat_a" culture="Culture.neutral_culture" weight="1.4" appearance="0.9" Type="HeadArmor">
 		<ItemComponent>
 			<Armor head_armor="16" body_armor="0" hair_cover_type="type2" beard_cover_type="none" modifier_group="cloth" material_type="Cloth"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags Civilian="true" UseTeamColor="true"/>
 	</Item>
 	<Item id="sloven_helmet" name="{=osa_sloven_helmet}[OSA] Eastern Conical Helmet" mesh="ap_sloven_helmet" culture="Culture.neutral_culture" weight="2.6" appearance="0.9" Type="HeadArmor">
 		<ItemComponent>
 			<Armor head_armor="94" body_armor="0" hair_cover_type="type2" beard_cover_type="none" modifier_group="plate" material_type="Plate"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="green_hat" name="{=osa_green_hat}[OSA] Green Cloth Hat" mesh="ap_green_hat" culture="Culture.neutral_culture" weight="1.2" appearance="0.9" Type="HeadArmor">
 		<ItemComponent>
 			<Armor head_armor="14" body_armor="0" hair_cover_type="type2" beard_cover_type="none" modifier_group="cloth" material_type="Cloth"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true" Civilian="true" />
+		<Flags Civilian="true" UseTeamColor="true"/>
 	</Item>
 	<!-- region Vlandian Helmets -->
 	<Item id="vlandia_helmet_s_ii" name="{=osa_vlandia_helmet_s_ii}[OSA] Western Flat Topped Helmet Over Leather" mesh="ap_vlandia_helmet_s_ii" culture="Culture.neutral_culture" weight="2.2" appearance="0.9" Type="HeadArmor">
 		<ItemComponent>
 			<Armor head_armor="50" body_armor="0" hair_cover_type="type2" beard_cover_type="none" modifier_group="plate" material_type="Plate"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="vlandia_helmet_s_iii" name="{=osa_vlandia_helmet_s_iii}[OSA] Western Flat Topped Helmet Over Mail" mesh="ap_vlandia_helmet_s_iii" culture="Culture.neutral_culture" weight="3.2" appearance="0.9" Type="HeadArmor">
 		<ItemComponent>
-			<Armor head_armor="100" body_armor="6" hair_cover_type="all" beard_cover_type="none" modifier_group="plate" material_type="Plate"/>
+			<Armor head_armor="100" body_armor="6" hair_cover_type="all" beard_cover_type="none" modifier_group="plate" material_type="Plate" arm_armor="30"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 </Items>

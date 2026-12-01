@@ -429,6 +429,18 @@
 		</ItemComponent>
 		<Flags UseTeamColor="true"/>
 	</Item>
+	<Item id="AR_battania_armor_r" name="{=osa_ar_battania_armor_r}[OSA] Highland Fur Coat Over Tunic" mesh="AR_battania_armor_r" culture="Culture.neutral_culture" weight="2.1" difficulty="0" appearance="0.1" Type="BodyArmor">
+		<ItemComponent>
+			<Armor body_armor="12" leg_armor="12" covers_body="true" modifier_group="leather" material_type="Leather" has_gender_variations="true" arm_armor="8"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true" Civilian="true"/>
+	</Item>
+	<Item id="AR_battania_armor_s" name="{=osa_ar_battania_armor_s}[OSA] Highland Fur Coat Over Mail" mesh="AR_battania_armor_s" culture="Culture.neutral_culture" subtype="body_armor" weight="7.5" difficulty="0" appearance="1.2" Type="BodyArmor">
+		<ItemComponent>
+			<Armor body_armor="44" leg_armor="30" covers_body="true" modifier_group="chain" material_type="Chainmail" arm_armor="33"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
+	</Item>
 	<!-- Empire Armors -->
 	<Item id="AR_empire_armor_a" name="{=osa_ar_empire_armor_a}[OSA] Imperial Leather Subarmalis Over Tunic" mesh="AR_empire_armor_a" culture="Culture.neutral_culture" weight="3.1" Type="BodyArmor" appearance="1.3">
 		<ItemComponent>
@@ -549,6 +561,24 @@
 			<Armor body_armor="8" leg_armor="8" covers_body="true" modifier_group="cloth_unarmoured" material_type="Cloth" has_gender_variations="true" arm_armor="6"/>
 		</ItemComponent>
 		<Flags UseTeamColor="true" Civilian="true"/>
+	</Item>
+	<Item id="AR_empire_armor_u" name="{=osa_ar_empire_armor_u}[OSA] Ornate Iron Scale Armor" mesh="AR_empire_armor_u" subtype="body_armor" culture="Culture.empire" weight="16.0" difficulty="0" appearance="6.0" Type="BodyArmor">
+		<ItemComponent>
+			<Armor body_armor="70" leg_armor="30" covers_body="true" modifier_group="plate" material_type="Plate" arm_armor="12"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
+	</Item>
+	<Item id="AR_empire_armor_v" name="{=osa_ar_empire_armor_v}[OSA] Ornate Scale Armor Over Mail" mesh="AR_empire_armor_v" subtype="body_armor" culture="Culture.empire" weight="16.0" difficulty="0" appearance="6.0" Type="BodyArmor">
+		<ItemComponent>
+			<Armor body_armor="100" leg_armor="62" covers_body="true" modifier_group="plate" material_type="Plate" arm_armor="52"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
+	</Item>
+	<Item id="AR_empire_armor_v2" name="{=osa_ar_empire_armor_v2}[OSA] Ornate Iron Scale Armor Over Mail" mesh="AR_empire_armor_v2" subtype="body_armor" culture="Culture.empire" weight="16.0" difficulty="0" appearance="6.0" Type="BodyArmor">
+		<ItemComponent>
+			<Armor body_armor="100" leg_armor="62" covers_body="true" modifier_group="plate" material_type="Plate" arm_armor="52"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
 	</Item>
 	<Item id="AR_empire_brass_lamellar_a" name="{=osa_ar_empire_brass_lamellar_a}[OSA] Imperial Brass Lamellar Over Leather" mesh="AR_empire_brass_lamellar_a" culture="Culture.neutral_culture" weight="21" Type="BodyArmor" appearance="2">
 		<ItemComponent>
@@ -737,7 +767,7 @@
 		<ItemComponent>
 			<Armor body_armor="40" leg_armor="40" covers_body="true" modifier_group="chain" material_type="Chainmail" has_gender_variations="false" arm_armor="40"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true" Civilian="true"/>
+		<Flags UseTeamColor="true"/>
 	</Item>
 	<Item id="AR_monk_robe_c2" name="{=osa_ar_monk_robe_c2}[OSA] Western Mailed Plain Robe" mesh="AR_monk_robe_c" culture="Culture.neutral_culture" weight="10" Type="BodyArmor" appearance="1">
 		<ItemComponent>
@@ -750,6 +780,25 @@
 			<Armor body_armor="40" leg_armor="40" covers_body="true" modifier_group="chain" material_type="Chainmail" has_gender_variations="false" arm_armor="40"/>
 		</ItemComponent>
 		<Flags Civilian="true"/>
+	</Item>
+	<!-- Nord Armors -->
+	<Item id="AR_nord_armor_a" name="{=osa_ar_nord_armor_a}[OSA] Lordly Nord Plate Armor" mesh="AR_nord_armor_a" culture="Culture.neutral_culture" weight="26" appearance="6" Type="BodyArmor">
+		<ItemComponent>
+			<Armor body_armor="110" leg_armor="82" covers_body="true" modifier_group="plate" material_type="Plate" arm_armor="40"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
+	</Item>
+	<Item id="AR_nord_armor_b" name="{=osa_ar_nord_armor_b}[OSA] Kingly Nord Plate Armor" mesh="AR_nord_armor_b" culture="Culture.neutral_culture" weight="26" appearance="6" Type="BodyArmor">
+		<ItemComponent>
+			<Armor body_armor="110" leg_armor="82" covers_body="true" modifier_group="plate" material_type="Plate" arm_armor="40"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
+	</Item>
+	<Item id="AR_nord_armor_c" name="{=osa_ar_nord_armor_c}[OSA] Gilded Raider Plate Armor" mesh="AR_nord_armor_c" culture="Culture.neutral_culture" weight="26" appearance="6" Type="BodyArmor">
+		<ItemComponent>
+			<Armor body_armor="110" leg_armor="72" covers_body="true" modifier_group="plate" material_type="Plate" arm_armor="55"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
 	</Item>
 	<!-- Sturgia Armors -->
 	<Item id="AR_sturgia_armor_a" name="{=osa_ar_sturgia_armor_a}[OSA] Northern Padded Leather Vest Over Mail" mesh="AR_sturgia_armor_a" culture="Culture.neutral_culture" weight="10.2" Type="BodyArmor" appearance="1.3" difficulty="0" subtype="body_armor">
@@ -803,6 +852,18 @@
 	<Item id="AR_sturgia_armor_f2" name="{=osa_ar_sturgia_armor_f2}[OSA] Northern Lamellar Coat Over Mail" mesh="AR_sturgia_armor_f2" culture="Culture.neutral_culture" weight="21.5" Type="BodyArmor" appearance="3">
 		<ItemComponent>
 			<Armor body_armor="85" leg_armor="38" covers_body="true" modifier_group="plate" material_type="Plate" arm_armor="40"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
+	</Item>
+	<Item id="AR_sturgia_armor_g" name="{=osa_ar_sturgia_armor_g}[OSA] Northern Heavy Lamellar Coat Over Mail" mesh="AR_sturgia_armor_g" culture="Culture.neutral_culture" weight="26" appearance="3" Type="BodyArmor">
+		<ItemComponent>
+			<Armor body_armor="110" leg_armor="82" covers_body="true" modifier_group="plate" material_type="Plate" arm_armor="40"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
+	</Item>
+	<Item id="AR_sturgia_armor_g2" name="{=osa_ar_sturgia_armor_g2}[OSA] Northern Heavy Lamellar Coat Over Mail" mesh="AR_sturgia_armor_g2" culture="Culture.neutral_culture" weight="26" appearance="3" Type="BodyArmor">
+		<ItemComponent>
+			<Armor body_armor="110" leg_armor="82" covers_body="true" modifier_group="plate" material_type="Plate" arm_armor="40"/>
 		</ItemComponent>
 		<Flags UseTeamColor="true"/>
 	</Item>
@@ -870,6 +931,12 @@
 	<Item id="AR_vlandia_armor_h2" name="{=osa_ar_vlandia_armor_h2}[OSA] Western Reticulated Plate Over Aketon" mesh="AR_vlandia_armor_h2" culture="Culture.neutral_culture" weight="10" Type="BodyArmor" appearance="1">
 		<ItemComponent>
 			<Armor body_armor="90" leg_armor="25" covers_body="true" modifier_group="plate" material_type="Plate" has_gender_variations="true" arm_armor="25"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
+	</Item>
+	<Item id="AR_vlandia_armor_h3" name="{=osa_ar_vlandia_armor_h3}[OSA] Western Reticulated Plate Over Leather" mesh="AR_vlandia_armor_h3" culture="Culture.neutral_culture" weight="12" appearance="1" Type="BodyArmor">
+		<ItemComponent>
+			<Armor body_armor="98" leg_armor="30" covers_body="true" modifier_group="plate" material_type="Plate" has_gender_variations="true" arm_armor="30"/>
 		</ItemComponent>
 		<Flags UseTeamColor="true"/>
 	</Item>
@@ -999,6 +1066,12 @@
 		</ItemComponent>
 		<Flags UseTeamColor="true"/>
 	</Item>
+	<Item id="AR_vlandia_leather_b" name="{=osa_ar_vlandia_leather_b}Western Rough Leather Scale Armor" mesh="AR_vlandia_leather_b" subtype="body_armor" culture="Culture.vlandia" weight="6.9" difficulty="0" appearance="1" Type="BodyArmor" multiplayer_item="false">
+		<ItemComponent>
+			<Armor body_armor="24" leg_armor="22" covers_body="true" modifier_group="leather" material_type="Leather" arm_armor="18"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true" Civilian="true"/>
+	</Item>
 	<Item id="AR_vlandia_scale_a" name="{=osa_ar_vlandia_scale_a}[OSA] Western Long Scale Vest Over Mail Hauberk" mesh="AR_vlandia_scale_a" culture="Culture.neutral_culture" weight="36.9" Type="BodyArmor" appearance="3" difficulty="0" subtype="body_armor">
 		<ItemComponent>
 			<Armor body_armor="105" leg_armor="100" covers_body="true" has_gender_variations="true" modifier_group="plate" material_type="Plate" arm_armor="76"/>
@@ -1010,6 +1083,30 @@
 			<Armor body_armor="95" leg_armor="68" covers_body="true" has_gender_variations="true" modifier_group="plate" material_type="Plate" arm_armor="74"/>
 		</ItemComponent>
 		<Flags UseTeamColor="true"/>
+	</Item>
+	<Item id="AR_vlandia_scale_c" name="{=osa_ar_vlandia_scale_c}[OSA] Western Rough Leather Scale Over Mail" subtype="body_armor" mesh="AR_vlandia_scale_c" culture="Culture.vlandia" weight="21" difficulty="0" appearance="1.2" Type="BodyArmor">
+		<ItemComponent>
+			<Armor body_armor="67" leg_armor="55" covers_body="true" modifier_group="chain" material_type="Chainmail" has_gender_variations="true" arm_armor="59"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
+	</Item>
+	<Item id="AR_vlandia_scale_d" name="{=osa_ar_vlandia_scale_d}[OSA] Iron Scale Armor" mesh="AR_vlandia_scale_d" culture="Culture.vlandia" weight="14" appearance="1" Type="BodyArmor">
+		<ItemComponent>
+			<Armor body_armor="48" leg_armor="36" arm_armor="36" has_gender_variations="true" covers_body="true" modifier_group="plate" material_type="Plate"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
+	</Item>
+	<Item id="AR_vlandia_scale_e" name="{=osa_ar_vlandia_scale_e}[OSA] Leather Scale Armor Over Mail" subtype="body_armor" mesh="AR_vlandia_scale_e" culture="Culture.vlandia" weight="21" difficulty="0" appearance="1.2" Type="BodyArmor">
+		<ItemComponent>
+			<Armor body_armor="67" leg_armor="55" covers_body="true" modifier_group="chain" material_type="Chainmail" has_gender_variations="true" arm_armor="59"/>
+		</ItemComponent>
+		<Flags UseTeamColor="false"/>
+	</Item>
+	<Item id="AR_vlandia_scale_f" name="{=osa_ar_vlandia_scale_f}[OSA] Iron Scale Armor Over Mail" mesh="AR_vlandia_scale_f" subtype="body_armor" culture="Culture.vlandia" weight="15.1" difficulty="0" appearance="3" Type="BodyArmor">
+		<ItemComponent>
+			<Armor body_armor="95" leg_armor="68" covers_body="true" has_gender_variations="true" modifier_group="plate" material_type="Plate" arm_armor="74"/>
+		</ItemComponent>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<!-- Misc Armors -->
 	<Item id="AR_bandit_armor_a" name="{=osa_ar_bandit_armor_a}[OSA] Studded Fur Armor With Mail" mesh="AR_bandit_armor_a" culture="Culture.neutral_culture" weight="0.6" Type="BodyArmor" appearance="1" difficulty="0" subtype="body_armor">

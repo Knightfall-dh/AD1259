@@ -4,40 +4,40 @@
 	<!-- Aserai Helmets -->
 	<Item id="DZ_aserai_helmet_d" name="{=osa_dz_aserai_helmet_d}[OSA] Desert Decorated Closed Cap Helmet" mesh="DZ_aserai_helmet_d" culture="Culture.neutral_culture" weight="4" appearance="2.6" Type="HeadArmor">
 		<ItemComponent>
-			<Armor head_armor="106" body_armor="70" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="all"/>
+			<Armor head_armor="106" body_armor="70" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="all" arm_armor="30"/>
 		</ItemComponent>
 		<Flags UseTeamColor="true"/>
 	</Item>
 	<Item id="DZ_aserai_helmet_f" name="{=osa_dz_aserai_helmet_f}[OSA] Desert Noble Pointed Helmet" mesh="DZ_aserai_helmet_f" culture="Culture.neutral_culture" weight="2.8" appearance="9" Type="HeadArmor" difficulty="0" subtype="head_armor">
 		<ItemComponent>
-			<Armor head_armor="90" body_armor="16" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="type3"/>
+			<Armor head_armor="90" body_armor="16" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="type3" arm_armor="30"/>
 		</ItemComponent>
 		<Flags UseTeamColor="true"/>
 	</Item>
 	<!-- Empire Helmets -->
 	<Item id="DZ_empire_helmet_a" name="{=osa_dz_empire_helmet_a}[OSA] Imperial Mailled Kettle Helmet" mesh="DZ_empire_helmet_a" culture="Culture.neutral_culture" weight="4" appearance="2.6" Type="HeadArmor">
 		<ItemComponent>
-			<Armor head_armor="106" body_armor="65" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="all"/>
+			<Armor head_armor="106" body_armor="65" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="all" arm_armor="30"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="DZ_empire_helmet_b" name="{=osa_dz_empire_helmet_b}[OSA] Imperial Cataphract's Domed Helmet" mesh="DZ_empire_helmet_b" culture="Culture.neutral_culture" weight="4" appearance="2.6" Type="HeadArmor">
 		<ItemComponent>
-			<Armor head_armor="106" body_armor="65" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="all"/>
+			<Armor head_armor="106" body_armor="65" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="all" arm_armor="30"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="DZ_empire_helmet_c" name="{=osa_dz_empire_helmet_c}[OSA] Imperial Plumed Cataphract's Domed Helmet" mesh="DZ_empire_helmet_c" culture="Culture.neutral_culture" weight="4" appearance="2.6" Type="HeadArmor">
 		<ItemComponent>
-			<Armor head_armor="114" body_armor="65" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="all"/>
+			<Armor head_armor="114" body_armor="65" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="all" arm_armor="30"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="DZ_empire_helmet_d" name="{=osa_dz_empire_helmet_d}[OSA] Imperial Cataphract's Bent Conical Helmet" mesh="DZ_empire_helmet_d" culture="Culture.neutral_culture" weight="4.2" appearance="2.6" Type="HeadArmor">
 		<ItemComponent>
-			<Armor head_armor="144" body_armor="82" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="type2"/>
+			<Armor head_armor="144" body_armor="82" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="type2" arm_armor="30"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="DZ_empire_helmet_e" name="{=osa_dz_empire_helmet_e}[OSA] Imperial Pointed Kettle Over Padding" mesh="DZ_empire_helmet_e" culture="Culture.neutral_culture" weight="1.5" appearance="1" Type="HeadArmor">
 		<ItemComponent>
@@ -49,93 +49,93 @@
 		<ItemComponent>
 			<Armor head_armor="76" body_armor="5" has_gender_variations="false" hair_cover_type="type3" modifier_group="plate" material_type="Plate" beard_cover_type="type3"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="DZ_empire_helmet_g" name="{=osa_dz_empire_helmet_g}[OSA] Imperial Pointed Kettle Over Mail" mesh="DZ_empire_helmet_g" culture="Culture.neutral_culture" weight="3.6" appearance="1" Type="HeadArmor">
 		<ItemComponent>
 			<Armor head_armor="84" body_armor="5" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="none"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="DZ_empire_helmet_h" name="{=osa_dz_empire_helmet_h}[OSA] Imperial Feathered Pointed Kettle Over Mail" mesh="DZ_empire_helmet_h" culture="Culture.neutral_culture" weight="3.8" appearance="1" Type="HeadArmor" difficulty="0" subtype="head_armor">
 		<ItemComponent>
-			<Armor head_armor="90" body_armor="5" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate"/>
+			<Armor head_armor="90" body_armor="5" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" arm_armor="15"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="DZ_empire_helmet_i" name="{=osa_dz_empire_helmet_i}[OSA] Imperial Cataphract's Feathered Pointed Kettle" mesh="DZ_empire_helmet_i" culture="Culture.neutral_culture" weight="4.2" appearance="2.6" Type="HeadArmor">
 		<ItemComponent>
-			<Armor head_armor="144" body_armor="82" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="type2"/>
+			<Armor head_armor="144" body_armor="82" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="type2" arm_armor="30"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="DZ_empire_helmet_j" name="{=osa_dz_empire_helmet_j}[OSA] Imperial Cataphract's Plumed Pointed Kettle" mesh="DZ_empire_helmet_j" culture="Culture.neutral_culture" weight="4.2" appearance="2.6" Type="HeadArmor">
 		<ItemComponent>
-			<Armor head_armor="136" body_armor="65" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="type2"/>
+			<Armor head_armor="136" body_armor="65" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="type2" arm_armor="30"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<!-- Khuzait Helmets -->
 	<Item id="DZ_khuzait_helmet_a" name="{=osa_dz_khuzait_helmet_a}[OSA] Eastern Silvered Lamellar Helmet" mesh="DZ_khuzait_helmet_a" culture="Culture.neutral_culture" weight="3.3" appearance="1.6" Type="HeadArmor" difficulty="0" subtype="head_armor">
 		<ItemComponent>
 			<Armor head_armor="77" body_armor="0" has_gender_variations="false" hair_cover_type="type2" modifier_group="plate" material_type="Plate"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="DZ_khuzait_helmet_b" name="{=osa_dz_khuzait_helmet_b}[OSA] Eastern Open Plumed Banded Helmet" mesh="DZ_khuzait_helmet_b" culture="Culture.neutral_culture" weight="4.5" appearance="2.2" Type="HeadArmor" difficulty="0" subtype="head_armor">
 		<ItemComponent>
-			<Armor head_armor="94" body_armor="0" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="type2"/>
+			<Armor head_armor="94" body_armor="0" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="type2" arm_armor="25"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="DZ_khuzait_helmet_c" name="{=osa_dz_khuzait_helmet_c}[OSA] Eastern Closed Plumed Banded Helmet" mesh="DZ_khuzait_helmet_c" culture="Culture.neutral_culture" weight="4" appearance="2.6" Type="HeadArmor">
 		<ItemComponent>
-			<Armor head_armor="106" body_armor="65" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="all"/>
+			<Armor head_armor="106" body_armor="65" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="all" arm_armor="30"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="DZ_khuzait_helmet_d" name="{=osa_dz_khuzait_helmet_d}[OSA] Eastern Plumed Banded Helmet With Facemask" mesh="DZ_khuzait_helmet_d" culture="Culture.neutral_culture" weight="4.5" appearance="2.4" Type="HeadArmor" difficulty="0" subtype="head_armor">
 		<ItemComponent>
-			<Armor head_armor="119" body_armor="90" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="all"/>
+			<Armor head_armor="119" body_armor="90" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="all" arm_armor="30"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="DZ_khuzait_helmet_e" name="{=osa_dz_khuzait_helmet_e}[OSA] Eastern Decorated Noble Helmet With Facemask" mesh="DZ_khuzait_helmet_e" culture="Culture.neutral_culture" weight="4.5" appearance="2.4" Type="HeadArmor" difficulty="0" subtype="head_armor">
 		<ItemComponent>
-			<Armor head_armor="119" body_armor="90" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="all"/>
+			<Armor head_armor="119" body_armor="90" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="all" arm_armor="35"/>
 		</ItemComponent>
 		<Flags UseTeamColor="true"/>
 	</Item>
 	<!-- Strugian Helmets -->
 	<Item id="DZ_sturgia_helmet_a" name="{=osa_dz_sturgia_helmet_a}[OSA] Northern Plumed Visored Cap Over Closed Mail" mesh="DZ_sturgia_helmet_a" culture="Culture.neutral_culture" weight="4.1" appearance="1" Type="HeadArmor">
 		<ItemComponent>
-			<Armor head_armor="86" body_armor="40" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate"/>
+			<Armor head_armor="86" body_armor="40" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" arm_armor="30"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="DZ_sturgia_helmet_b" name="{=osa_dz_sturgia_helmet_b}[OSA] Northern Domed Helmet Over Padded Cloth" mesh="DZ_sturgia_helmet_b" culture="Culture.neutral_culture" weight="3.2" appearance="1.3" Type="HeadArmor">
 		<ItemComponent>
-			<Armor head_armor="74" body_armor="0" has_gender_variations="false" hair_cover_type="type3" modifier_group="plate" material_type="Plate" beard_cover_type="type1"/>
+			<Armor head_armor="74" body_armor="0" has_gender_variations="false" hair_cover_type="type3" modifier_group="plate" material_type="Plate" beard_cover_type="type1" arm_armor="20"/>
 		</ItemComponent>
 		<Flags UseTeamColor="true"/>
 	</Item>
 	<Item id="DZ_sturgia_helmet_c" name="{=osa_dz_sturgia_helmet_c}[OSA] Northern Domed Helmet Over Padded Mail" mesh="DZ_sturgia_helmet_c" culture="Culture.neutral_culture" weight="1.9" appearance="1.3" Type="HeadArmor" difficulty="0" subtype="head_armor">
 		<ItemComponent>
-			<Armor head_armor="84" body_armor="0" has_gender_variations="false" hair_cover_type="type3" beard_cover_type="type1" modifier_group="plate" material_type="Plate"/>
+			<Armor head_armor="84" body_armor="0" has_gender_variations="false" hair_cover_type="type3" beard_cover_type="type1" modifier_group="plate" material_type="Plate" arm_armor="35"/>
 		</ItemComponent>
 		<Flags UseTeamColor="true"/>
 	</Item>
 	<Item id="DZ_sturgia_helmet_d" name="{=osa_dz_sturgia_helmet_d}[OSA] Northern Feathered Domed Helmet Over Mail" mesh="DZ_sturgia_helmet_d" culture="Culture.neutral_culture" weight="2.2" appearance="1" Type="HeadArmor" difficulty="0" subtype="head_armor">
 		<ItemComponent>
-			<Armor head_armor="97" body_armor="0" has_gender_variations="false" hair_cover_type="type3" beard_cover_type="type1" modifier_group="plate" material_type="Plate"/>
+			<Armor head_armor="97" body_armor="0" has_gender_variations="false" hair_cover_type="type3" beard_cover_type="type1" modifier_group="plate" material_type="Plate" arm_armor="30"/>
 		</ItemComponent>
 		<Flags UseTeamColor="true"/>
 	</Item>
 	<!-- Vlandian Helmets -->
 	<Item id="DZ_vlandia_helmet_a" name="{=osa_dz_vlandia_helmet_a}[OSA] Western Pointed Helmet With Leather" mesh="DZ_vlandia_helmet_a" culture="Culture.neutral_culture" weight="1.2" appearance="1" Type="HeadArmor" difficulty="0" subtype="head_armor">
 		<ItemComponent>
-			<Armor head_armor="63" body_armor="16" has_gender_variations="false" hair_cover_type="type3" modifier_group="plate" material_type="Plate"/>
+			<Armor head_armor="63" body_armor="16" has_gender_variations="false" hair_cover_type="type3" modifier_group="plate" material_type="Plate" arm_armor="15"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 </Items>

@@ -216,19 +216,19 @@
 		<ItemComponent>
 			<Armor body_armor="30" modifier_group="chain" material_type="Chainmail" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_aserai_shoulder_y2" name="{=osa_ar_aserai_shoulder_y2}[OSA] Southern Mail Shoulders With Zebra Skin" mesh="AR_aserai_shoulder_y2" culture="Culture.neutral_culture" weight="4" appearance="3" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="30" modifier_group="chain" material_type="Chainmail" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_aserai_shoulder_y3" name="{=osa_ar_aserai_shoulder_y3}[OSA] Southern Mail Shoulders With Lion Pelt" mesh="AR_aserai_shoulder_y3" culture="Culture.neutral_culture" weight="4" appearance="3" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="30" modifier_group="chain" material_type="Chainmail" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_aserai_scale_shoulder_a" name="{=osa_ar_aserai_scale_shoulder_a}[OSA] Iron Scale Shoulder Guards" mesh="AR_aserai_scale_shoulder_a" culture="Culture.neutral_culture" weight="1.8" appearance="5" Type="Cape">
 		<ItemComponent>
@@ -264,13 +264,13 @@
 		<ItemComponent>
 			<Armor body_armor="34" modifier_group="plate" material_type="Plate"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_battanian_shoulder_b" name="{=osa_ar_battanian_shoulder_b}[OSA] Highland Leather Shoulders" mesh="AR_battanian_shoulder_b" culture="Culture.neutral_culture" weight="1.4" appearance="1.5" Type="Cape" subtype="body_armor">
 		<ItemComponent>
 			<Armor body_armor="16" modifier_group="leather" material_type="Leather" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_battanian_shoulder_c" name="{=osa_ar_battanian_shoulder_c}[OSA] Highland Cured Leather Shoulders With Striped Cape" mesh="AR_battanian_shoulder_c" culture="Culture.neutral_culture" weight="1.2" appearance="1.8" Type="Cape" subtype="body_armor">
 		<ItemComponent>
@@ -288,7 +288,7 @@
 		<ItemComponent>
 			<Armor body_armor="8" modifier_group="leather" material_type="Leather"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_battanian_shoulder_f" name="{=osa_ar_battanian_shoulder_f}[OSA] Highland Simple Shoulder Straps With Tartan Cape" mesh="AR_battanian_shoulder_f" culture="Culture.neutral_culture" weight="1" appearance="1" Type="Cape">
 		<ItemComponent>
@@ -307,6 +307,12 @@
 			<Armor body_armor="18" modifier_group="leather" material_type="Leather"/>
 		</ItemComponent>
 		<Flags UseTeamColor="true"/>
+	</Item>
+	<Item id="AR_bear_cloak_a" name="{=osa_ar_bear_cloak_a}[OSA] Berserker Cloak" mesh="AR_bear_cloak_a" culture="Culture.neutral_culture" weight="3.8" appearance="4" Type="Cape">
+		<ItemComponent>
+			<Armor head_armor="34" body_armor="25" arm_armor="0" modifier_group="leather" material_type="Leather"/>
+		</ItemComponent>
+		<Flags Civilian="true" UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_empire_shoulders_a" name="{=osa_ar_empire_shoulders_a}[OSA] Highland Cured Leather Shoulders With Scarf" mesh="AR_empire_shoulders_a" culture="Culture.neutral_culture" weight="1.2" appearance="1.8" Type="Cape" subtype="body_armor" difficulty="0">
 		<ItemComponent>
@@ -341,6 +347,12 @@
 	<Item id="AR_fur_cape_d" name="{=osa_ar_fur_cape_d}[OSA] Furred Hide Cape" mesh="AR_fur_cape_d" culture="Culture.neutral_culture" subtype="body_armor" weight="4.0" appearance="1.5" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="16" modifier_group="cloth_unarmoured" material_type="Cloth"/>
+		</ItemComponent>
+		<Flags Civilian="true" UseTeamColor="false"/>
+	</Item>
+	<Item id="AR_fur_cape_f" name="{=osa_ar_fur_cape_f}[OSA] Furred Long Cape" mesh="AR_fur_cape_f" culture="Culture.neutral_culture" subtype="body_armor" weight="4.0" appearance="1.5" Type="Cape">
+		<ItemComponent>
+			<Armor body_armor="32" modifier_group="leather" material_type="Leather"/>
 		</ItemComponent>
 		<Flags Civilian="true" UseTeamColor="false"/>
 	</Item>
@@ -384,7 +396,7 @@
 		<ItemComponent>
 			<Armor body_armor="55" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_imperial_leather_cape_a" name="{=osa_ar_imperial_leather_cape_a}[OSA] Imperial Leather Shoulders With Cape" mesh="AR_imperial_leather_cape_a" culture="Culture.neutral_culture" subtype="body_armor" weight="4.0" appearance="1.5" Type="Cape">
 		<ItemComponent>
@@ -408,67 +420,67 @@
 		<ItemComponent>
 			<Armor body_armor="60" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_imperial_shoulders_a2" name="{=osa_ar_imperial_shoulders_a2}[OSA] Imperial Gilded Lamellar Shoulders Over Leather" mesh="AR_imperial_shoulders_a2" culture="Culture.neutral_culture" weight="3.5" appearance="3" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="60" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_imperial_shoulders_b" name="{=osa_ar_imperial_shoulders_b}[OSA] Imperial Lamellar Pauldrons Over Leather" mesh="AR_imperial_shoulders_b" culture="Culture.neutral_culture" weight="4.1" appearance="1" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="36" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_imperial_shoulders_c" name="{=osa_ar_imperial_shoulders_c}[OSA] Imperial Scale Shoulders" mesh="AR_imperial_shoulders_c" culture="Culture.neutral_culture" weight="4.1" appearance="1" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="36" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_imperial_shoulders_d" name="{=osa_ar_imperial_shoulders_d}[OSA] Imperial Scale Shoulders With Lamellar" mesh="AR_imperial_shoulders_d" culture="Culture.neutral_culture" weight="3.5" appearance="3" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="70" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_imperial_shoulders_e" name="{=osa_ar_imperial_shoulders_e}[OSA] Imperial Lamellar Shoulders With Leopard Pelt" mesh="AR_imperial_shoulders_e" culture="Culture.neutral_culture" weight="4.8" appearance="3" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="60" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_imperial_shoulders_e2" name="{=osa_ar_imperial_shoulders_e2}[OSA] Imperial Gilded Lamellar Shoulders With Leopard Pelt" mesh="AR_imperial_shoulders_e2" culture="Culture.neutral_culture" weight="4.8" appearance="3" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="60" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_imperial_shoulders_e3" name="{=osa_ar_imperial_shoulders_e3}[OSA] Imperial Lamellar Shoulders With Snow Leopard Pelt" mesh="AR_imperial_shoulders_e3" culture="Culture.neutral_culture" weight="4.8" appearance="3" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="60" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_imperial_shoulders_e4" name="{=osa_ar_imperial_shoulders_e4}[OSA] Imperial Gilded Lamellar Shoulders With Snow Leopard Pelt" mesh="AR_imperial_shoulders_e4" culture="Culture.neutral_culture" weight="4.8" appearance="3" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="60" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_imperial_shoulders_f" name="{=osa_ar_imperial_shoulders_f}[OSA] Imperial Lamellar Pauldrons With Leopard Pelt" mesh="AR_imperial_shoulders_f" culture="Culture.neutral_culture" weight="4.6" appearance="1" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="36" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_imperial_shoulders_f2" name="{=osa_ar_imperial_shoulders_f2}[OSA] Imperial Lamellar Pauldrons With Snow Leopard Pelt" mesh="AR_imperial_shoulders_f2" culture="Culture.neutral_culture" weight="4.6" appearance="1" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="36" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_imperial_shoulders_g" name="{=osa_ar_imperial_shoulders_g}[OSA] Imperial Bronze Pauldrons With Scarf" mesh="AR_imperial_shoulders_g" culture="Culture.neutral_culture" weight="3.5" appearance="4" Type="Cape">
 		<ItemComponent>
@@ -492,43 +504,43 @@
 		<ItemComponent>
 			<Armor body_armor="31" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_imperial_shoulders_k" name="{=osa_ar_imperial_shoulders_k}[OSA] Studded Iron Imperial Neckguard With Leopard Pelt" mesh="AR_imperial_shoulders_k" culture="Culture.neutral_culture" weight="3.8" appearance="2" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="31" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_imperial_shoulders_j2" name="{=osa_ar_imperial_shoulders_j2}[OSA] Studded Brass Imperial Neckguard With Snow Leopard Pelt" mesh="AR_imperial_shoulders_j2" culture="Culture.neutral_culture" weight="3.8" appearance="2" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="31" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_imperial_shoulders_k2" name="{=osa_ar_imperial_shoulders_k2}[OSA] Studded Iron Imperial Neckguard With Snow Leopard Pelt" mesh="AR_imperial_shoulders_k2" culture="Culture.neutral_culture" weight="3.8" appearance="2" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="31" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_imperial_shoulders_l" name="{=osa_ar_imperial_shoulders_l}[OSA] Imperial Brass Scale Shoulders" mesh="AR_imperial_shoulders_l" culture="Culture.neutral_culture" weight="4.1" appearance="1" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="36" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_imperial_shoulders_m" name="{=osa_ar_imperial_shoulders_m}[OSA] Imperial Leather Shoulders" mesh="AR_imperial_shoulders_m" culture="Culture.neutral_culture" weight="2.1" appearance="1" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="16" arm_armor="0" modifier_group="leather" material_type="Leather"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_imperial_shoulders_n" name="{=osa_ar_imperial_shoulders_n}[OSA] Imperial Mail Shoulders" mesh="AR_imperial_shoulders_n" culture="Culture.neutral_culture" weight="2.7" appearance="1" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="27" arm_armor="0" modifier_group="chain" material_type="Chainmail"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_imperial_shoulders_o" name="{=osa_ar_imperial_shoulders_o}[OSA] Imperial Studded Strip Shoulders With Lamellar Pauldrons And Focale" mesh="AR_imperial_shoulders_o" culture="Culture.neutral_culture" weight="4.1" appearance="1" Type="Cape">
 		<ItemComponent>
@@ -558,19 +570,19 @@
 		<ItemComponent>
 			<Armor body_armor="60" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_imperial_shoulders_q2" name="{=osa_ar_imperial_shoulders_q2}[OSA] Imperial Gilded Lamellar Shoulders With Lion Pelt" mesh="AR_imperial_shoulders_q2" culture="Culture.neutral_culture" weight="4.8" appearance="3" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="60" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_imperial_shoulders_r" name="{=osa_ar_imperial_shoulders_r}[OSA] Imperial Lamellar Pauldrons With Lion Pelt" mesh="AR_imperial_shoulders_r" culture="Culture.neutral_culture" weight="4.6" appearance="1" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="36" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_imperial_shoulders_s" name="{=osa_ar_imperial_shoulders_s}[OSA] Imperial Studded Leather Shoulders With Focale" mesh="AR_imperial_shoulders_s" culture="Culture.neutral_culture" weight="2.1" appearance="1" Type="Cape">
 		<ItemComponent>
@@ -594,19 +606,19 @@
 		<ItemComponent>
 			<Armor body_armor="36" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_imperial_shoulders_w" name="{=osa_ar_imperial_shoulders_w}[OSA] Imperial Steel Scale Pauldrons" mesh="AR_imperial_shoulders_w" culture="Culture.neutral_culture" weight="4.5" appearance="1.8" Type="Cape" subtype="body_armor">
 		<ItemComponent>
 			<Armor body_armor="34" modifier_group="plate" material_type="Plate"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_imperial_shoulders_x" name="{=osa_ar_imperial_shoulders_x}[OSA] Imperial Steel Scale Shoulders" mesh="AR_imperial_shoulders_x" culture="Culture.neutral_culture" weight="4.1" appearance="1" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="36" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_imperial_shoulders_y" name="{=osa_ar_imperial_shoulders_y}[OSA] Imperial Decorated Leather Harness Over Scale With Cape" mesh="AR_imperial_shoulders_y" culture="Culture.neutral_culture" weight="14" appearance="6" Type="Cape">
 		<ItemComponent>
@@ -618,7 +630,7 @@
 		<ItemComponent>
 			<Armor body_armor="31" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_imperial_shoulders_za" name="{=osa_ar_imperial_shoulders_za}[OSA] Imperial Studded Brass Neckguard With Long Cape" mesh="AR_imperial_shoulders_za" culture="Culture.neutral_culture" weight="3.6" appearance="2" Type="Cape">
 		<ItemComponent>
@@ -632,11 +644,47 @@
 		</ItemComponent>
 		<Flags UseTeamColor="true"/>
 	</Item>
+	<Item id="AR_imperial_shoulders_zc" name="{=osa_ar_imperial_shoulders_zc}[OSA] Northern Mail Shoulders With Snow Leopard Pelt" mesh="AR_imperial_shoulders_zc" culture="Culture.neutral_culture" weight="4" appearance="3" Type="Cape">
+		<ItemComponent>
+			<Armor body_armor="30" modifier_group="chain" material_type="Chainmail" arm_armor="0"/>
+		</ItemComponent>
+		<Flags UseTeamColor="false"/>
+	</Item>
+	<Item id="AR_imperial_shoulders_zd" name="{=osa_ar_imperial_shoulders_zd}[OSA] Leather Shoulders With Leopard Pelt" mesh="AR_imperial_shoulders_zd" culture="Culture.neutral_culture" weight="4" appearance="3" Type="Cape">
+		<ItemComponent>
+			<Armor body_armor="30" modifier_group="leather" material_type="Leather" arm_armor="0"/>
+		</ItemComponent>
+		<Flags UseTeamColor="false"/>
+	</Item>
+	<Item id="AR_imperial_shoulders_ze" name="{=osa_ar_imperial_shoulders_ze}[OSA] Leather Shoulders With Snow Leopard Pelt" mesh="AR_imperial_shoulders_ze" culture="Culture.neutral_culture" weight="4" appearance="3" Type="Cape">
+		<ItemComponent>
+			<Armor body_armor="30" modifier_group="leather" material_type="Leather" arm_armor="0"/>
+		</ItemComponent>
+		<Flags UseTeamColor="false"/>
+	</Item>
+	<Item id="AR_imperial_shoulders_zf" name="{=osa_ar_imperial_shoulders_zf}[OSA] Imperial Gilded Shoulders With Cape" mesh="AR_imperial_shoulders_zf" culture="Culture.neutral_culture" weight="3" appearance="4" Type="Cape">
+		<ItemComponent>
+			<Armor body_armor="40" arm_armor="0" modifier_group="plate" material_type="Plate"/>
+		</ItemComponent>
+		<Flags UseTeamColor="false"/>
+	</Item>
+	<Item id="AR_imperial_shoulders_zg" name="{=osa_ar_imperial_shoulders_zg}Padded Leather Harness With Cape" mesh="AR_imperial_shoulders_zg" culture="Culture.neutral_culture" weight="8.5" appearance="7" Type="Cape">
+		<ItemComponent>
+			<Armor body_armor="30" modifier_group="leather" material_type="Leather"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
+	</Item>
+	<Item id="AR_imperial_shoulders_zg2" name="{=osa_ar_imperial_shoulders_zg2}Padded Leather Harness With Long Plaid Cape" mesh="AR_imperial_shoulders_zg2" culture="Culture.neutral_culture" weight="8.5" appearance="7" Type="Cape">
+		<ItemComponent>
+			<Armor body_armor="30" modifier_group="leather" material_type="Leather"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
+	</Item>
 	<Item id="AR_khuzait_cape_a" name="{=osa_ar_khuzait_cape_a}[OSA] Eastern Steel Lamellar With Hide Cape" mesh="AR_khuzait_cape_a" culture="Culture.neutral_culture" weight="3.9" appearance="4" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="32" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_khuzait_cape_b" name="{=osa_ar_khuzait_cape_b}[OSA] Eastern Steel Lamellar With Woolen Cape" mesh="AR_khuzait_cape_b" culture="Culture.neutral_culture" weight="3.9" appearance="4" Type="Cape">
 		<ItemComponent>
@@ -654,19 +702,19 @@
 		<ItemComponent>
 			<Armor body_armor="7" modifier_group="cloth_unarmoured" material_type="Cloth"/>
 		</ItemComponent>
-		<Flags Civilian="true" UseTeamColor="true"/>
+		<Flags Civilian="true" UseTeamColor="true" Stealth="true"/>
 	</Item>
 	<Item id="AR_khuzait_cape_e" name="{=osa_ar_khuzait_cape_e}[OSA] Eastern Linen Cape" mesh="AR_khuzait_cape_e" culture="Culture.neutral_culture" weight="1.5" appearance="1.5" Type="Cape" subtype="body_armor">
 		<ItemComponent>
 			<Armor body_armor="7" modifier_group="cloth_unarmoured" material_type="Cloth"/>
 		</ItemComponent>
-		<Flags Civilian="true" UseTeamColor="true"/>
+		<Flags Civilian="true" UseTeamColor="true" Stealth="true"/>
 	</Item>
 	<Item id="AR_khuzait_cape_f" name="{=osa_ar_khuzait_cape_f}[OSA] Eastern Leather Lamellar With Hide Cape" mesh="AR_khuzait_cape_f" culture="Culture.neutral_culture" weight="3.9" appearance="4" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="26" modifier_group="leather" material_type="Leather" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_khuzait_cape_g" name="{=osa_ar_khuzait_cape_g}[OSA] Eastern Leather Lamellar With Woolen Cape" mesh="AR_khuzait_cape_g" culture="Culture.neutral_culture" weight="3.9" appearance="4" Type="Cape">
 		<ItemComponent>
@@ -684,25 +732,25 @@
 		<ItemComponent>
 			<Armor body_armor="13" modifier_group="leather" material_type="Leather"/>
 		</ItemComponent>
-		<Flags Civilian="true" UseTeamColor="true"/>
+		<Flags Civilian="true" UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_lion_head_a" name="{=osa_ar_lion_head_a}[OSA] Decorated Lion Head Cloak" mesh="AR_lion_head_a" culture="Culture.neutral_culture" weight="6.0" appearance="3" Type="Cape">
 		<ItemComponent>
 			<Armor head_armor="34" body_armor="26" arm_armor="0" modifier_group="leather" material_type="Leather"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_lion_head_b" name="{=osa_ar_lion_head_b}[OSA] Plated Lion Head Cloak" mesh="AR_lion_head_b" culture="Culture.neutral_culture" weight="7.4" appearance="3" Type="Cape">
 		<ItemComponent>
 			<Armor head_armor="34" body_armor="32" arm_armor="0" modifier_group="leather" material_type="Leather"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_lion_head_d" name="{=osa_ar_lion_head_d}[OSA] Lion Head Cloak" mesh="AR_lion_head_d" culture="Culture.neutral_culture" weight="6.0" appearance="3" Type="Cape">
 		<ItemComponent>
 			<Armor head_armor="34" body_armor="26" arm_armor="0" modifier_group="leather" material_type="Leather"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_noble_collar_a" name="{=osa_ar_noble_collar_a}[OSA] Imperial Noble Shoulders With Cape" mesh="AR_noble_collar_a" culture="Culture.neutral_culture" weight="1.4" appearance="1" Type="Cape" is_merchandise="false">
 		<ItemComponent>
@@ -716,23 +764,77 @@
 		</ItemComponent>
 		<Flags UseTeamColor="true"/>
 	</Item>
+	<Item id="AR_nord_shoulder_a" name="{=osa_ar_nord_shoulder_a}[OSA] Pointed Hood" culture="Culture.neutral_culture" mesh="AR_nord_shoulder_a" subtype="body_armor" weight="0.35" difficulty="0" appearance="4" Type="Cape">
+		<ItemComponent>
+			<Armor body_armor="9" modifier_group="cloth_unarmoured" material_type="Cloth" stealth_factor="5"/>
+		</ItemComponent>
+		<Flags Civilian="true" UseTeamColor="true" Stealth="true"/>
+	</Item>
+	<Item id="AR_nord_shoulder_a2" name="{=osa_ar_nord_shoulder_a2}[OSA] Plain Pointed Hood" culture="Culture.neutral_culture" mesh="AR_nord_shoulder_a" subtype="body_armor" weight="0.35" difficulty="0" appearance="4" Type="Cape">
+		<ItemComponent>
+			<Armor body_armor="9" modifier_group="cloth_unarmoured" material_type="Cloth" stealth_factor="5"/>
+		</ItemComponent>
+		<Flags Civilian="true" UseTeamColor="false" Stealth="true"/>
+	</Item>
+	<Item id="AR_nord_shoulder_b" name="{=osa_ar_nord_shoulder_b}[OSA] Pointed Padded Hood" mesh="AR_nord_shoulder_b" culture="Culture.neutral_culture" weight="1.4" appearance="1" Type="Cape">
+		<ItemComponent>
+			<Armor body_armor="22" modifier_group="leather" material_type="Leather" arm_armor="0"/>
+		</ItemComponent>
+		<Flags Civilian="true" UseTeamColor="true"/>
+	</Item>
+	<Item id="AR_nord_shoulder_c" name="{=osa_ar_nord_shoulder_c}[OSA] Pointed Leather Hood" mesh="AR_nord_shoulder_c" culture="Culture.neutral_culture" weight="1.4" appearance="1" Type="Cape">
+		<ItemComponent>
+			<Armor body_armor="22" modifier_group="leather" material_type="Leather" arm_armor="0"/>
+		</ItemComponent>
+		<Flags Civilian="true"/>
+	</Item>
+	<Item id="AR_nord_shoulder_d" name="{=osa_ar_nord_shoulder_d}[OSA] Pointed Mail Hood" mesh="AR_nord_shoulder_d" culture="Culture.neutral_culture" subtype="body_armor" weight="2.8" appearance="0.6" Type="Cape">
+		<ItemComponent>
+			<Armor body_armor="30" modifier_group="chain" material_type="Chainmail"/>
+		</ItemComponent>
+		<Flags/>
+	</Item>
+	<Item id="AR_nord_shoulder_e" name="{=osa_ar_nord_shoulder_e}[OSA] Northern Padded Pauldrons" mesh="AR_nord_shoulder_e" culture="Culture.neutral_culture" weight="2.7" appearance="3" Type="Cape">
+		<ItemComponent>
+			<Armor body_armor="20" arm_armor="0" modifier_group="leather" material_type="Leather"/>
+		</ItemComponent>
+		<Flags UseTeamColor="false"/>
+	</Item>
+	<Item id="AR_nord_shoulder_f" name="{=osa_ar_nord_shoulder_f}[OSA] Reinforced Lamellar Pauldrons with Cape" mesh="AR_nord_shoulder_f" culture="Culture.neutral_culture" weight="2.5" appearance="3" Type="Cape">
+		<ItemComponent>
+			<Armor body_armor="30" arm_armor="0" modifier_group="plate" material_type="Plate"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
+	</Item>
+	<Item id="AR_nord_shoulder_g" name="{=osa_ar_nord_shoulder_g}[OSA] Leather Raider Shoulder" mesh="AR_nord_shoulders_g" culture="Culture.neutral_culture" weight="3" appearance="4" Type="Cape">
+		<ItemComponent>
+			<Armor body_armor="20" arm_armor="0" modifier_group="leather" material_type="Leather"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
+	</Item>
+	<Item id="AR_nord_shoulder_h" name="{=osa_ar_nord_shoulder_h}[OSA] Gilded Raider Shoulder With Cape" mesh="AR_nord_shoulders_h" culture="Culture.neutral_culture" weight="3" appearance="4" Type="Cape">
+		<ItemComponent>
+			<Armor body_armor="40" arm_armor="0" modifier_group="plate" material_type="Plate"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
+	</Item>
 	<Item id="AR_sturgia_shoulders_a" name="{=osa_ar_sturgia_shoulders_a}[OSA] Northern Leather Scale Shoulders" mesh="AR_sturgia_shoulders_a" culture="Culture.neutral_culture" weight="1.4" appearance="1" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="22" modifier_group="leather" material_type="Leather" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_sturgia_shoulders_a2" name="{=osa_ar_sturgia_shoulders_a2}[OSA] Northern Brass Lamellar Shoulders" mesh="AR_sturgia_shoulders_a2" culture="Culture.neutral_culture" weight="1.4" appearance="1" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="36" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_sturgia_shoulders_a3" name="{=osa_ar_sturgia_shoulders_a3}[OSA] Northern Iron Lamellar Shoulders" mesh="AR_sturgia_shoulders_a3" culture="Culture.neutral_culture" weight="1.4" appearance="1" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="36" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_sturgia_shoulders_a4" name="{=osa_ar_sturgia_shoulders_a4}[OSA] Northern Brass Lamellar Shoulders With Cape" mesh="AR_sturgia_shoulders_a4" culture="Culture.neutral_culture" weight="1.4" appearance="1" Type="Cape">
 		<ItemComponent>
@@ -750,7 +852,7 @@
 		<ItemComponent>
 			<Armor body_armor="25" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_sturgia_shoulders_c" name="{=osa_ar_sturgia_shoulders_c}[OSA] Northern Brass Scale Shoulders With Cape" mesh="AR_sturgia_shoulders_c" culture="Culture.neutral_culture" weight="3.9" appearance="4" Type="Cape">
 		<ItemComponent>
@@ -768,11 +870,65 @@
 		<ItemComponent>
 			<Armor body_armor="16" modifier_group="leather" material_type="Leather" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_sturgia_shoulders_e2" name="{=osa_ar_sturgia_shoulders_e2}[OSA] Northern Chainmail Shoulders" mesh="AR_sturgia_shoulders_e2" culture="Culture.neutral_culture" weight="1.4" appearance="1.5" Type="Cape" subtype="body_armor">
 		<ItemComponent>
-			<Armor body_armor="22" modifier_group="chain" material_type="Chainmail" arm_armor="0"/>
+			<Armor body_armor="30" modifier_group="chain" material_type="Chainmail" arm_armor="0"/>
+		</ItemComponent>
+		<Flags UseTeamColor="false"/>
+	</Item>
+	<Item id="AR_sturgia_shoulders_f" name="{=osa_ar_sturgia_shoulders_f}[OSA] Northern Leather Shoulders With Hide Cape" mesh="AR_sturgia_shoulders_f" culture="Culture.neutral_culture" weight="3.9" appearance="4" Type="Cape">
+		<ItemComponent>
+			<Armor body_armor="20" modifier_group="leather" material_type="Leather" arm_armor="0"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
+	</Item>
+	<Item id="AR_sturgia_shoulders_f2" name="{=osa_ar_sturgia_shoulders_f2}[OSA] Northern Leather Shoulders With Woolen Cape" mesh="AR_sturgia_shoulders_f2" culture="Culture.neutral_culture" weight="3.9" appearance="4" Type="Cape">
+		<ItemComponent>
+			<Armor body_armor="20" modifier_group="leather" material_type="Leather" arm_armor="0"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
+	</Item>
+	<Item id="AR_sturgia_shoulders_f3" name="{=osa_ar_sturgia_shoulders_f3}[OSA] Northern Leather Shoulders With Linen Cape" mesh="AR_sturgia_shoulders_f3" culture="Culture.neutral_culture" weight="3.9" appearance="4" Type="Cape">
+		<ItemComponent>
+			<Armor body_armor="20" modifier_group="leather" material_type="Leather" arm_armor="0"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
+	</Item>
+	<Item id="AR_sturgia_shoulders_g" name="{=osa_ar_sturgia_shoulders_g}[OSA] Northern Chainmail Shoulders With Hide Cape" mesh="AR_sturgia_shoulders_g" culture="Culture.neutral_culture" weight="3.9" appearance="4" Type="Cape">
+		<ItemComponent>
+			<Armor body_armor="27" modifier_group="chain" material_type="Chainmail" arm_armor="0"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
+	</Item>
+	<Item id="AR_sturgia_shoulders_g2" name="{=osa_ar_sturgia_shoulders_g2}[OSA] Northern Chainmail Shoulders With Woolen Cape" mesh="AR_sturgia_shoulders_g2" culture="Culture.neutral_culture" weight="3.9" appearance="4" Type="Cape">
+		<ItemComponent>
+			<Armor body_armor="27" modifier_group="chain" material_type="Chainmail" arm_armor="0"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
+	</Item>
+	<Item id="AR_sturgia_shoulders_g3" name="{=osa_ar_sturgia_shoulders_g3}[OSA] Northern Chainmail Shoulders With Linen Cape" mesh="AR_sturgia_shoulders_g3" culture="Culture.neutral_culture" weight="3.9" appearance="4" Type="Cape">
+		<ItemComponent>
+			<Armor body_armor="27" modifier_group="chain" material_type="Chainmail" arm_armor="0"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
+	</Item>
+	<Item id="AR_sturgia_shoulders_h" name="{=osa_ar_sturgia_shoulders_h}[OSA] Nordic Large Lamellar Shoulders With Linen Cape" mesh="AR_sturgia_shoulders_h" culture="Culture.neutral_culture" weight="3.5" appearance="2" Type="Cape">
+		<ItemComponent>
+			<Armor body_armor="32" modifier_group="plate" material_type="Plate" arm_armor="0"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
+	</Item>
+	<Item id="AR_sturgia_shoulders_h2" name="{=osa_ar_sturgia_shoulders_h2}[OSA] Large Steel Lamellar Shoulders With Linen Cape" mesh="AR_sturgia_shoulders_h2" culture="Culture.neutral_culture" weight="3.5" appearance="2" Type="Cape">
+		<ItemComponent>
+			<Armor body_armor="32" modifier_group="plate" material_type="Plate" arm_armor="0"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
+	</Item>
+	<Item id="AR_sturgia_shoulders_h3" name="{=osa_ar_sturgia_shoulders_h3}[OSA] Large Brass Lamellar Shoulders With Linen Cape" mesh="AR_sturgia_shoulders_h3" culture="Culture.neutral_culture" weight="3.5" appearance="2" Type="Cape">
+		<ItemComponent>
+			<Armor body_armor="32" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
 		<Flags UseTeamColor="true"/>
 	</Item>
@@ -798,15 +954,21 @@
 		<ItemComponent>
 			<Armor body_armor="36" modifier_group="plate" material_type="Plate" arm_armor="0"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_vlandia_shoulders_e" name="{=osa_ar_vlandia_shoulders_e}[OSA] Western Leather Shoulders" mesh="AR_vlandia_shoulders_e" culture="Culture.neutral_culture" weight="2.7" appearance="1" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="27" arm_armor="0" modifier_group="leather" material_type="Leather"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_vlandia_shoulders_f" name="{=osa_ar_vlandia_shoulders_f}[OSA] Western Reinforced Ornate Pauldrons With Cape" mesh="AR_vlandia_shoulders_f" culture="Culture.neutral_culture" weight="3.4" appearance="7" Type="Cape">
+		<ItemComponent>
+			<Armor body_armor="50" modifier_group="plate" material_type="Plate"/>
+		</ItemComponent>
+		<Flags UseTeamColor="true"/>
+	</Item>
+	<Item id="AR_vlandia_shoulders_g" name="{=osa_ar_vlandia_shoulders_g}[OSA] Western Scale Shoulderguards With Cape" mesh="AR_vlandia_shoulders_g" culture="Culture.neutral_culture" weight="3.4" appearance="7" Type="Cape">
 		<ItemComponent>
 			<Armor body_armor="50" modifier_group="plate" material_type="Plate"/>
 		</ItemComponent>
@@ -816,32 +978,32 @@
 		<ItemComponent>
 			<Armor head_armor="6" body_armor="22" arm_armor="7" modifier_group="leather" material_type="Leather"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_wolf_head_cloak_b" name="{=osa_ar_wolf_head_cloak_b}[OSA] Brown Wolfskin Cloak" mesh="AR_wolf_head_cloak_b" culture="Culture.neutral_culture" weight="3.6" appearance="3" Type="Cape">
 		<ItemComponent>
 			<Armor head_armor="6" body_armor="22" arm_armor="7" modifier_group="leather" material_type="Leather"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<!-- Arm Armors -->
 	<Item id="AR_pict_glove_a" name="{=osa_ar_pict_glove_a}[OSA] Highland Mail Mitten" mesh="AR_pict_glove_a" culture="Culture.neutral_culture" weight="1.4" appearance="1.6" Type="HandArmor">
 		<ItemComponent>
 			<Armor arm_armor="45" modifier_group="chain" material_type="Chainmail" covers_hands="true"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_pict_glove_b" name="{=osa_ar_pict_glove_b}[OSA] Highland Plated Mail Mitten" mesh="AR_pict_glove_b" culture="Culture.neutral_culture" weight="1.4" appearance="1.6" Type="HandArmor">
 		<ItemComponent>
 			<Armor arm_armor="50" modifier_group="chain" material_type="Chainmail" covers_hands="true"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_brass_scale_gloves" name="{=osa_ar_brass_scale_gloves}[OSA] Highland Scale Gauntlets" mesh="AR_brass_scale_gloves" culture="Culture.neutral_culture" weight="1.5" appearance="3" Type="HandArmor">
 		<ItemComponent>
 			<Armor arm_armor="50" modifier_group="plate" material_type="Plate" covers_hands="true"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_empire_gloves_a" name="{=osa_ar_empire_gloves_a}[OSA] Lordly Vambrace" mesh="AR_empire_gloves_a" culture="Culture.neutral_culture" weight="0.6" appearance="1" Type="HandArmor">
 		<ItemComponent>
@@ -871,7 +1033,7 @@
 		<ItemComponent>
 			<Armor arm_armor="22" modifier_group="cloth" material_type="Cloth" covers_hands="false"/>
 		</ItemComponent>
-		<Flags Civilian="true" UseTeamColor="false"/>
+		<Flags Civilian="false" UseTeamColor="false"/>
 	</Item>
 	<Item id="AR_khuzait_gloves_a" name="{=osa_ar_khuzait_gloves_a}[OSA] Eastern Plated Vambraces" mesh="AR_khuzait_gloves_a" culture="Culture.neutral_culture" weight="0.5" appearance="1" Type="HandArmor">
 		<ItemComponent>

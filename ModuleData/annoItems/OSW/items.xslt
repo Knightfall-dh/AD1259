@@ -209,6 +209,7 @@
 	<xsl:template match="CraftedItem[@id='AR_northern_2h_mace_t5']"/>
 	<xsl:template match="CraftedItem[@id='AR_crude_2h_mace_t2']"/>
 	<xsl:template match="CraftedItem[@id='AR_crude_2h_mace_t3']"/>
+	<xsl:template match="CraftedItem[@id='AR_small_falx_3_t5']"/>
 	<!-- #endregion -->
 	<!-- region OSA_crafting_pieces-->
 	<xsl:template match="CraftingPiece[@id='spear_guard_9']"/>

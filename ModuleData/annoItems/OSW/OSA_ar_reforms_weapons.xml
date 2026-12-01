@@ -152,6 +152,30 @@
 		</Pieces>
 		<!-- Length: 88 Weight: 0.8 -->
 	</CraftedItem>
+	<CraftedItem id="AR_small_bardiche_t3" name="{=osa_ar_small_bardiche_t3}Crude Small Bardiche" crafting_template="OneHandedAxe" culture="Culture.empire" modifier_group="axe">
+		<Pieces>
+			<Piece id="AR_axe_head_a" Type="Blade"/>
+			<Piece id="axe_craft_2_handle" Type="Handle" scale_factor="107"/>
+			<Piece id="default_polearm_pommel" Type="Pommel"/>
+		</Pieces>
+		<!-- Length: 77 Weight: 1.07 -->
+	</CraftedItem>
+	<CraftedItem id="AR_small_bardiche_t4" name="{=osa_ar_small_bardiche_t4}Small Bardiche" crafting_template="OneHandedAxe" culture="Culture.empire" modifier_group="axe">
+		<Pieces>
+			<Piece id="AR_axe_head_a" Type="Blade"/>
+			<Piece id="axe_craft_18_handle" Type="Handle" scale_factor="92"/>
+			<Piece id="default_polearm_pommel" Type="Pommel"/>
+		</Pieces>
+		<!-- Length: 83 Weight: 1.03 -->
+	</CraftedItem>
+	<CraftedItem id="AR_small_bardiche_t5" name="{=osa_ar_small_bardiche_t5}Fine Steel Small Bardiche" crafting_template="OneHandedAxe" culture="Culture.empire" modifier_group="axe">
+		<Pieces>
+			<Piece id="AR_axe_head_b" Type="Blade"/>
+			<Piece id="axe_craft_16_handle" Type="Handle" scale_factor="104"/>
+			<Piece id="default_polearm_pommel" Type="Pommel"/>
+		</Pieces>
+		<!-- Length: 88 Weight: 1.1 -->
+	</CraftedItem>
 	<CraftedItem id="AR_iltanlar_axe_t2" name="{=osa_ar_iltanlar_axe_t2}[OSA] Steppe Small Axe" crafting_template="OneHandedAxe" culture="Culture.neutral_culture" modifier_group="axe">
 		<Pieces>
 			<Piece id="axe_craft_32_head" Type="Blade"/>
@@ -230,6 +254,30 @@
 		</Pieces>
 		<!-- Length: 125 Weight: 1.4 -->
 	</CraftedItem>
+	<CraftedItem id="AR_vaegir_2haxe_2_t3" name="{=osa_ar_vaegir_2haxe_2_t3}Short Bardiche" crafting_template="TwoHandedAxe" culture="Culture.sturgia" modifier_group="axe">
+		<Pieces>
+			<Piece id="axe_craft_38_head" Type="Blade" scale_factor="90"/>
+			<Piece id="axe_craft_32_handle" Type="Handle" scale_factor="90"/>
+			<Piece id="default_polearm_pommel" Type="Pommel"/>
+		</Pieces>
+		<!-- Length: 104 Weight: 1.45 -->
+	</CraftedItem>
+	<CraftedItem id="AR_vaegir_2haxe_3_t4" name="{=osa_ar_vaegir_2haxe_3_t4}Heavy Bardiche" crafting_template="TwoHandedAxe" culture="Culture.sturgia" modifier_group="axe">
+		<Pieces>
+			<Piece id="axe_craft_38_head" Type="Blade" scale_factor="98"/>
+			<Piece id="axe_craft_6_handle" Type="Handle"/>
+			<Piece id="default_polearm_pommel" Type="Pommel"/>
+		</Pieces>
+		<!-- Length: 136 Weight: 1.43 -->
+	</CraftedItem>
+	<CraftedItem id="AR_vaegir_2haxe_4_t5" name="{=osa_ar_vaegir_2haxe_4_t5}Fine Steel Bardiche" crafting_template="TwoHandedAxe" culture="Culture.sturgia" modifier_group="axe">
+		<Pieces>
+			<Piece id="axe_craft_38_head" Type="Blade" scale_factor="110"/>
+			<Piece id="axe_craft_9_handle" Type="Handle"/>
+			<Piece id="spear_pommel_12" Type="Pommel"/>
+		</Pieces>
+		<!-- Length: 140 Weight: 1.35 -->
+	</CraftedItem>
 	<!-- #region 1h Swords -->
 	<CraftedItem id="AR_aserai_noble_sword_5_t5" name="{=osa_ar_aserai_noble_sword_5_t5}[OSA] Engraved Scimitar" crafting_template="OneHandedSword" culture="Culture.neutral_culture" modifier_group="sword">
 		<Pieces>
@@ -275,6 +323,105 @@
 			<Piece id="AR_empire_pommel_a" Type="Pommel" scale_factor="110"/>
 		</Pieces>
 		<!-- Length: 102 Weight: 0.99 -->
+	</CraftedItem>
+	<CraftedItem id="AR_darshi_sword_1_t2" name="{=osa_ar_darshi_sword_1_t2}Iron Shamshir" crafting_template="OneHandedSword" culture="Culture.aserai" modifier_group="sword">
+		<Pieces>
+			<Piece id="aserai_blade_9" Type="Blade"/>
+			<Piece id="AR_basic_guard_b" Type="Guard"/>
+			<Piece id="sturgian_grip_14" Type="Handle"/>
+			<Piece id="AR_basic_pommel_c" Type="Pommel"/>
+		</Pieces>
+		<!-- Length: 102 Weight: 1.21 -->
+	</CraftedItem>
+	<CraftedItem id="AR_darshi_sword_2_t3" name="{=osa_ar_darshi_sword_2_t3}Shamshir" crafting_template="OneHandedSword" culture="Culture.aserai" modifier_group="sword">
+		<Pieces>
+			<Piece id="vlandian_blade_8" Type="Blade" scale_factor="110"/>
+			<Piece id="khuzait_guard_1" Type="Guard"/>
+			<Piece id="empire_grip_1" Type="Handle"/>
+			<Piece id="aserai_pommel_2" Type="Pommel"/>
+		</Pieces>
+		<!-- Length: 98 Weight: 1.24 -->
+	</CraftedItem>
+	<CraftedItem id="AR_darshi_sword_3_t3" name="{=osa_ar_darshi_sword_3_t3}Wide Shamshir" crafting_template="OneHandedSword" culture="Culture.aserai" modifier_group="sword">
+		<Pieces>
+			<Piece id="aserai_blade_26" Type="Blade" scale_factor="98"/>
+			<Piece id="khuzait_guard_6" Type="Guard"/>
+			<Piece id="vlandian_grip_2" Type="Handle" scale_factor="97"/>
+			<Piece id="aserai_pommel_1" Type="Pommel"/>
+		</Pieces>
+		<!-- Length: 104 Weight: 1.22 -->
+	</CraftedItem>
+	<CraftedItem id="AR_darshi_sword_4_t4" name="{=osa_ar_darshi_sword_4_t4}Fine Steel Shamshir" crafting_template="OneHandedSword" culture="Culture.aserai" modifier_group="sword">
+		<Pieces>
+			<Piece id="empire_noble_blade_4" Type="Blade" scale_factor="97"/>
+			<Piece id="sturgian_guard_5" Type="Guard"/>
+			<Piece id="sturgian_noble_grip_1" Type="Handle" scale_factor="90"/>
+			<Piece id="khuzait_pommel_1" Type="Pommel"/>
+		</Pieces>
+		<!-- Length: 103 Weight: 1.28 -->
+	</CraftedItem>
+	<CraftedItem id="AR_darshi_sword_5_t4" name="{=osa_ar_darshi_sword_5_t4}Fine Steel Wide Shamshir" crafting_template="OneHandedSword" culture="Culture.aserai" modifier_group="sword">
+		<Pieces>
+			<Piece id="aserai_blade_5" Type="Blade" scale_factor="90"/>
+			<Piece id="khuzait_guard_8" Type="Guard"/>
+			<Piece id="khuzait_noble_grip_2" Type="Handle"/>
+			<Piece id="aserai_noble_pommel_1" Type="Pommel"/>
+		</Pieces>
+		<!-- Length: 107 Weight: 1.41 -->
+	</CraftedItem>
+	<CraftedItem id="AR_darshi_sword_6_t5" name="{=osa_ar_darshi_sword_6_t5}Thamaskene Steel Shamshir" crafting_template="OneHandedSword" culture="Culture.aserai" modifier_group="sword">
+		<Pieces>
+			<Piece id="aserai_blade_11" Type="Blade"/>
+			<Piece id="aserai_noble_guard_4" Type="Guard"/>
+			<Piece id="empire_grip_17" Type="Handle"/>
+			<Piece id="aserai_noble_pommel_4" Type="Pommel"/>
+		</Pieces>
+		<!-- Length: 115 Weight: 1.27 -->
+	</CraftedItem>
+	<CraftedItem id="AR_darshi_noble_sword_1_t5" name="{=osa_ar_darshi_noble_sword_1_t5}Decorated Long Shamshir" crafting_template="OneHandedSword" is_merchandise="false" culture="Culture.aserai" modifier_group="sword">
+		<Pieces>
+			<Piece id="aserai_noble_blade_5" Type="Blade" scale_factor="110"/>
+			<Piece id="khuzait_noble_guard_4" Type="Guard"/>
+			<Piece id="empire_noble_grip_2" Type="Handle" scale_factor="120"/>
+			<Piece id="AR_khuzait_pommel_a" Type="Pommel" scale_factor="90"/>
+		</Pieces>
+		<!-- Length: 105 Weight: 1.26 -->
+	</CraftedItem>
+	<CraftedItem id="AR_darshi_noble_sword_2_t5" name="{=osa_ar_darshi_noble_sword_2_t5}Gilded Noble Shamshir" crafting_template="OneHandedSword" is_merchandise="false" culture="Culture.aserai" modifier_group="sword">
+		<Pieces>
+			<Piece id="aserai_blade_5" Type="Blade" scale_factor="96"/>
+			<Piece id="sturgian_noble_guard_4" Type="Guard"/>
+			<Piece id="empire_noble_grip_4" Type="Handle"/>
+			<Piece id="AR_aserai_pommel_a" Type="Pommel" scale_factor="90"/>
+		</Pieces>
+		<!-- Length: 120 Weight: 1.14 -->
+	</CraftedItem>
+	<CraftedItem id="AR_darshi_noble_sword_3_t5" name="{=osa_ar_darshi_noble_sword_3_t5}Spahbed's Thamaskene Steel Shamshir" crafting_template="OneHandedSword" is_merchandise="false" culture="Culture.aserai" modifier_group="sword">
+		<Pieces>
+			<Piece id="aserai_blade_27" Type="Blade" scale_factor="101"/>
+			<Piece id="aserai_noble_guard_2" Type="Guard" scale_factor="90"/>
+			<Piece id="sturgian_noble_grip_1" Type="Handle" scale_factor="110"/>
+			<Piece id="AR_empire_pommel_b" Type="Pommel" scale_factor="110"/>
+		</Pieces>
+		<!-- Length: 105 Weight: 1.39 -->
+	</CraftedItem>
+	<CraftedItem id="AR_darshi_noble_sword_4_t5" name="{=osa_ar_darshi_noble_sword_4_t5}Immortal Thamaskene Steel Shamshir" crafting_template="OneHandedSword" is_merchandise="false" culture="Culture.aserai" modifier_group="sword">
+		<Pieces>
+			<Piece id="aserai_noble_blade_5" Type="Blade"/>
+			<Piece id="aserai_noble_guard_3" Type="Guard"/>
+			<Piece id="sturgian_noble_grip_4" Type="Handle" scale_factor="110"/>
+			<Piece id="empire_noble_pommel_3" Type="Pommel" scale_factor="90"/>
+		</Pieces>
+		<!-- Length: 96 Weight: 1.35 -->
+	</CraftedItem>
+	<CraftedItem id="AR_darshi_royal_sword_1_t6" name="{=osa_ar_darshi_royal_sword_1_t6}Shah's Thamaskene Steel Shamshir" crafting_template="OneHandedSword" culture="Culture.aserai" is_merchandise="false" modifier_group="sword">
+		<Pieces>
+			<Piece id="vlandian_noble_blade_8" Type="Blade" scale_factor="110"/>
+			<Piece id="khuzait_noble_guard_4" Type="Guard"/>
+			<Piece id="empire_noble_grip_2" Type="Handle" scale_factor="110"/>
+			<Piece id="AR_aserai_pommel_a" Type="Pommel" scale_factor="94"/>
+		</Pieces>
+		<!-- Length: 101 Weight: 1.18 -->
 	</CraftedItem>
 	<CraftedItem id="AR_empire_sword_5_t4" name="{=osa_ar_empire_sword_5_t4}[OSA] Balanced Spatha" crafting_template="OneHandedSword" culture="Culture.neutral_culture" modifier_group="sword">
 		<Pieces>
@@ -411,6 +558,33 @@
 		</Pieces>
 		<!-- Length: 104 Weight: 1.53 -->
 	</CraftedItem>
+	<CraftedItem id="AR_small_falx_1_t3" name="{=osa_ar_falx_1_t3}[OSA] Crude Small Falx" crafting_template="OneHandedSword" culture="Culture.neutral_culture" modifier_group="sword">
+		<Pieces>
+			<Piece id="AR_battania_blade_a" Type="Blade"/>
+			<Piece id="AR_basic_guard_a" Type="Guard"/>
+			<Piece id="sturgian_grip_14" Type="Handle" scale_factor="110"/>
+			<Piece id="cleaver_pommel_4" Type="Pommel"/>
+		</Pieces>
+		<!-- Length: 104 Weight: 1.32 -->
+	</CraftedItem>
+	<CraftedItem id="AR_small_falx_2_t4" name="{=osa_ar_falx_2_t4}[OSA] Steel Small Falx" crafting_template="OneHandedSword" culture="Culture.neutral_culture" modifier_group="sword">
+		<Pieces>
+			<Piece id="AR_battania_blade_b" Type="Blade"/>
+			<Piece id="cleaver_guard_4" Type="Guard"/>
+			<Piece id="cleaver_grip_3" Type="Handle"/>
+			<Piece id="aserai_pommel_1" Type="Pommel"/>
+		</Pieces>
+		<!-- Length: 108 Weight: 1.47 -->
+	</CraftedItem>
+	<CraftedItem id="AR_small_falx_3_t5" name="{=osa_ar_falx_3_t5}[OSA] Fine Steel Small Falx" crafting_template="OneHandedSword" culture="Culture.neutral_culture" modifier_group="sword">
+		<Pieces>
+			<Piece id="AR_battania_blade_b" Type="Blade"/>
+			<Piece id="battania_guard_1" Type="Guard"/>
+			<Piece id="khuzait_grip_17" Type="Handle"/>
+			<Piece id="coh_sword_pommel_1" Type="Pommel" scale_factor="90"/>
+		</Pieces>
+		<!-- Length: 111 Weight: 1.5 -->
+	</CraftedItem>
 	<!-- #region 2h Swords -->
 	<CraftedItem id="AR_battania_2hsword_4_t4" name="{=osa_ar_battania_2hsword_4_t4}[OSA] Short Falx" crafting_template="TwoHandedSword" culture="Culture.neutral_culture" modifier_group="sword">
 		<Pieces>
@@ -457,6 +631,15 @@
 		</Pieces>
 		<!-- Length: 125 Weight: 1.3 -->
 	</CraftedItem>
+	<CraftedItem id="AR_western_2hsword_t5" name="{=osa_ar_western_2hsword_t5}Thamaskene Steel Two Hander" crafting_template="TwoHandedSword" culture="Culture.vlandia" modifier_group="sword">
+		<Pieces>
+			<Piece id="empire_blade_7" Type="Blade"/>
+			<Piece id="vlandian_guard_3" Type="Guard"/>
+			<Piece id="sturgian_grip_22" Type="Handle"/>
+			<Piece id="empire_pommel_3" Type="Pommel"/>
+		</Pieces>
+		<!-- Length: 113 Weight: 1.11 -->
+	</CraftedItem>
 	<!-- #region Daggers -->
 	<CraftedItem id="AR_pugio_a" name="{=osa_ar_pugio_a}[OSA] Decorated Pugio" crafting_template="Dagger" culture="Culture.neutral_culture" modifier_group="sword">
 		<Pieces>
@@ -502,6 +685,15 @@
 			<Piece id="khuzait_pommel_5" Type="Pommel"/>
 		</Pieces>
 		<!-- Length: 55 Weight: 0.62 -->
+	</CraftedItem>
+	<CraftedItem id="AR_kituga_b" name="{=osa_ar_kituga_b}Kituga" crafting_template="Dagger" culture="Culture.khuzait" modifier_group="sword">
+		<Pieces>
+			<Piece id="dagger_blade_9" Type="Blade"/>
+			<Piece id="AR_basic_guard_a" Type="Guard"/>
+			<Piece id="sturgian_grip_12" Type="Handle"/>
+			<Piece id="AR_basic_pommel_b" Type="Pommel"/>
+		</Pieces>
+		<!-- Length: 51 Weight: 0.61 -->
 	</CraftedItem>
 	<CraftedItem id="AR_skaen_a" name="{=osa_ar_skaen_a}[OSA] Decorated Skaen" crafting_template="Dagger" culture="Culture.neutral_culture" modifier_group="sword">
 		<Pieces>

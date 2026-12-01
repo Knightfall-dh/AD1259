@@ -43,32 +43,32 @@
 		<ItemComponent>
 			<Armor head_armor="18" body_armor="0" has_gender_variations="false" hair_cover_type="none" beard_cover_type="none" modifier_group="plate" material_type="Plate"/>
 		</ItemComponent>
-		<Flags Civilian="true" UseTeamColor="true"/>
+		<Flags Civilian="true" UseTeamColor="false"/>
 	</Item>
 	<Item id="tiara_x" name="{=osa_tiara_x}[OSA][Crown] Imperial Tiara" mesh="bl_tiara_x" culture="Culture.neutral_culture" weight="3.1" appearance="6" Type="HeadArmor" is_merchandise="false">
 		<ItemComponent>
 			<Armor head_armor="15" body_armor="0" has_gender_variations="false" hair_cover_type="none" beard_cover_type="none" modifier_group="plate" material_type="Plate"/>
 		</ItemComponent>
-		<Flags Civilian="true" UseTeamColor="true"/>
+		<Flags Civilian="true" UseTeamColor="false"/>
 	</Item>
 	<!-- Battanian Helmets -->
 	<Item id="wolfhelmet" name="{=osa_wolfhelmet}[OSA] Wolfskin Over Highland Helmet" subtype="head_armor" mesh="bl_battania_lord_fur" culture="Culture.neutral_culture" weight="2" appearance="4.2" Type="HeadArmor">
 		<ItemComponent>
 			<Armor head_armor="125" body_armor="16" has_gender_variations="true" hair_cover_type="all" modifier_group="plate" material_type="Plate"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="battanian_crown" name="{=osa_battanian_crown}[OSA][Crown] Highland Crown" mesh="bl_battania_crown_a" culture="Culture.neutral_culture" subtype="head_armor" weight="3.2" appearance="3" Type="headArmor">
 		<ItemComponent>
 			<Armor head_armor="94" body_armor="0" has_gender_variations="false" hair_cover_type="type1" beard_cover_type="none" modifier_group="plate" material_type="Plate"/>
 		</ItemComponent>
-		<Flags Civilian="true" UseTeamColor="true"/>
+		<Flags Civilian="true" UseTeamColor="false"/>
 	</Item>
 	<Item id="bearhelmet" name="{=osa_bearhelmet}[OSA] Bearskin Over Highland Helmet" subtype="head_armor" mesh="bl_battania_lord_fur_a" culture="Culture.neutral_culture" weight="4.5" appearance="2" Type="HeadArmor">
 		<ItemComponent>
 			<Armor head_armor="125" body_armor="16" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<!-- Empire Helmets -->
 	<Item id="roman_helmet_z" name="{=osa_roman_helmet_z}[OSA] Tall Helmet Over Stripped Cloth" subtype="head_armor" mesh="bl_roman_helmet_strips" culture="Culture.neutral_culture" weight="3.5" appearance="2" Type="HeadArmor">
@@ -79,21 +79,21 @@
 	</Item>
 	<Item id="visored_helmet_x" name="{=osa_visored_helmet_x}[OSA] Visored Cap Helmet" mesh="bl_visored_helmet_x" culture="Culture.neutral_culture" weight="4.2" appearance="2.6" Type="HeadArmor">
 		<ItemComponent>
-			<Armor head_armor="120" body_armor="82" has_gender_variations="false" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate"/>
+			<Armor head_armor="120" body_armor="82" has_gender_variations="false" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" arm_armor="30"/>
 		</ItemComponent>
-		<Flags UseTeamColor="true"/>
+		<Flags UseTeamColor="false"/>
 	</Item>
 	<!-- Strugian Helmets -->
 	<!-- Vlandian Helmets -->
 	<Item id="full_helm_over_mail_coif_x" name="{=osa_full_helm_over_mail_coif_x}[OSA] Western Crowned Helmet With Visor" subtype="head_armor" mesh="bl_vlandia_helmet_x" culture="Culture.neutral_culture" weight="5" appearance="2" Type="HeadArmor">
 		<ItemComponent>
-			<Armor head_armor="150" body_armor="116" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="all"/>
+			<Armor head_armor="150" body_armor="116" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="all" arm_armor="40"/>
 		</ItemComponent>
 		<Flags UseTeamColor="false"/>
 	</Item>
 	<Item id="full_helm_over_mail_coif_z" name="{=osa_full_helm_over_mail_coif_z}[OSA] Western Crowned Plate Helmet With Visor" subtype="head_armor" mesh="bl_vlandia_lord_helmet_z" culture="Culture.neutral_culture" weight="5" appearance="2" Type="HeadArmor">
 		<ItemComponent>
-			<Armor head_armor="150" body_armor="116" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="all"/>
+			<Armor head_armor="150" body_armor="116" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="all" arm_armor="40"/>
 		</ItemComponent>
 		<Flags UseTeamColor="false"/>
 	</Item>

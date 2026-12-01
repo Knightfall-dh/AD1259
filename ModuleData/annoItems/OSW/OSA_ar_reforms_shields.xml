@@ -632,7 +632,7 @@
 				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
 			</Weapon>
 		</ItemComponent>
-		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandPrimaryItemBone="true"/>
+		<Flags WoodenParry="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true"/>
 	</Item>
 	<Item id="AR_shield_infantry_zza" name="{=osa_ar_shield_infantry_zza}[Shield] Highland Large Reinforced Shield" body_name="bo_cap_battania_large_shield_c" shield_body_name="bo_battania_large_shield_c" recalculate_body="false" mesh="AR_shield_infantry_zza" using_tableau="true" weight="3.5" appearance="0.5" Type="Shield" item_holsters="shield_kite:shield_2:shield_3:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0.1,0,0" culture="Culture.neutral_culture">
 		<ItemComponent>
@@ -640,7 +640,7 @@
 				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
 			</Weapon>
 		</ItemComponent>
-		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandPrimaryItemBone="true"/>
+		<Flags WoodenParry="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true"/>
 	</Item>
 	<Item id="AR_shield_infantry_zzb" name="{=osa_ar_shield_infantry_zzb}[Shield] Buckler (Iron, Reinforced)" body_name="bo_cap_battania_targe_b" shield_body_name="bo_battania_targe_b" recalculate_body="false" mesh="AR_shield_infantry_zzb" using_tableau="true" weight="2.5" appearance="1.1" Type="Shield" item_holsters="left_forearm_shield" has_lower_holster_priority="true" holster_position_shift="-0.1,0.0,0" culture="Culture.neutral_culture">
 		<ItemComponent>
@@ -845,6 +845,231 @@
 	<Item id="AR_shield_infantry_zzr" name="{=osa_ar_shield_infantry_zzr}[Shield] Reinforced Woven Reed Oval Shield" body_name="bo_cap_aserai_shields_d" shield_body_name="bo_aserai_shields_c" recalculate_body="false" mesh="AR_shield_infantry_zzr" using_tableau="true" weight="7.3" appearance="0.9" Type="Shield" item_holsters="shield_kite:shield_2:shield_3:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0.1,0" culture="Culture.aserai">
 		<ItemComponent>
 			<Weapon weapon_class="SmallShield" body_armor="3" thrust_speed="82" thrust_damage="8" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="shield" position="0.19, -0.02, -0.05" rotation="-20,40,-10" weapon_length="70" center_of_mass="0.0,0.065,0.05" hit_points="500">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandSecondaryItemBone="true"/>
+	</Item>
+	<Item id="AR_shield_infantry_zzs" name="{=osa_ar_shield_infantry_zzs}Iron Bound Domed Shield" body_name="bo_cap_shield_aserai_infantary_a" shield_body_name="bo_shield_aserai_infantary_a" recalculate_body="false" mesh="AR_shield_infantry_zzs" using_tableau="true" weight="4.7" appearance="5" Type="Shield" item_holsters="shield_round:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0,0.01">
+		<ItemComponent>
+			<Weapon weapon_class="LargeShield" body_armor="1" thrust_speed="82" thrust_damage="5" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="hand_shield" position="0.23, -0.02, -0.05" rotation="-20,40,-10" weapon_length="70" center_of_mass="0.0,0.065,0.05" hit_points="540" modifier_group="shield">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandSecondaryItemBone="true"/>
+	</Item>
+	<Item id="AR_shield_infantry_zzs2" name="{=osa_ar_shield_infantry_zzs2}Bronze Bound Domed Shield" body_name="bo_cap_shield_aserai_infantary_a" shield_body_name="bo_shield_aserai_infantary_a" recalculate_body="false" mesh="AR_shield_infantry_zzs2" using_tableau="true" weight="4.7" appearance="5" Type="Shield" item_holsters="shield_round:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0,0.01">
+		<ItemComponent>
+			<Weapon weapon_class="LargeShield" body_armor="1" thrust_speed="82" thrust_damage="5" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="hand_shield" position="0.23, -0.02, -0.05" rotation="-20,40,-10" weapon_length="70" center_of_mass="0.0,0.065,0.05" hit_points="540" modifier_group="shield">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandSecondaryItemBone="true"/>
+	</Item>
+	<Item id="AR_shield_infantry_zzt" name="{=osa_ar_shield_infantry_zzt}Iron Rimmed Domed Shield" body_name="bo_cap_shield_aserai_infantary_b" shield_body_name="bo_shield_aserai_infantary_b" recalculate_body="false" mesh="AR_shield_infantry_zzt" using_tableau="true" weight="4.7" appearance="5" Type="Shield" item_holsters="shield_round:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0,0.01">
+		<ItemComponent>
+			<Weapon weapon_class="LargeShield" body_armor="2" thrust_speed="82" thrust_damage="5" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="hand_shield" position="0.23, -0.02, -0.05" rotation="-20,40,-10" weapon_length="70" center_of_mass="0.0,0.065,0.05" hit_points="560" modifier_group="shield">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandSecondaryItemBone="true"/>
+	</Item>
+	<Item id="AR_shield_infantry_zzt2" name="{=osa_ar_shield_infantry_zzt2}Bronze Rimmed Domed Shield" body_name="bo_cap_shield_aserai_infantary_b" shield_body_name="bo_shield_aserai_infantary_b" recalculate_body="false" mesh="AR_shield_infantry_zzt2" using_tableau="true" weight="4.7" appearance="5" Type="Shield" item_holsters="shield_round:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0,0.01">
+		<ItemComponent>
+			<Weapon weapon_class="LargeShield" body_armor="2" thrust_speed="82" thrust_damage="5" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="hand_shield" position="0.23, -0.02, -0.05" rotation="-20,40,-10" weapon_length="70" center_of_mass="0.0,0.065,0.05" hit_points="560" modifier_group="shield">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandSecondaryItemBone="true"/>
+	</Item>
+	<!-- Texture for next item used under CC license, attributable to Davicolt https://sketchfab.com/3d-models/3rd-roman-shield-dura-europos-free-d8a3a6c9419d4d0fbb3e351873b35e6a -->
+	<Item id="AR_shield_infantry_zzt3" name="{=osa_ar_shield_infantry_zzt3}Patterned Rimmed Domed Shield" body_name="bo_cap_shield_aserai_infantary_b" shield_body_name="bo_shield_aserai_infantary_b" recalculate_body="false" mesh="AR_shield_infantry_zzt3" using_tableau="true" weight="4.7" appearance="5" Type="Shield" item_holsters="shield_round:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0,0.01" is_merchandise="false">
+		<ItemComponent>
+			<Weapon weapon_class="LargeShield" body_armor="2" thrust_speed="82" thrust_damage="5" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="hand_shield" position="0.23, -0.02, -0.05" rotation="-20,40,-10" weapon_length="70" center_of_mass="0.0,0.065,0.05" hit_points="560" modifier_group="shield">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandSecondaryItemBone="true"/>
+	</Item>
+	<Item id="AR_shield_infantry_zzu" name="{=osa_ar_shield_infantry_zzu}Iron Decorated Domed Shield" body_name="bo_cap_shield_aserai_infantary_c" shield_body_name="bo_shield_aserai_infantary_c" recalculate_body="false" mesh="AR_shield_infantry_zzu" using_tableau="true" weight="4.7" appearance="5" Type="Shield" item_holsters="shield_round:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0,0.01">
+		<ItemComponent>
+			<Weapon weapon_class="LargeShield" body_armor="5" thrust_speed="82" thrust_damage="5" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="hand_shield" position="0.23, -0.02, -0.05" rotation="-20,40,-10" weapon_length="70" center_of_mass="0.0,0.065,0.05" hit_points="610" modifier_group="shield">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandSecondaryItemBone="true"/>
+	</Item>
+	<Item id="AR_shield_infantry_zzu2" name="{=osa_ar_shield_infantry_zzu2}Bronze Decorated Domed Shield" body_name="bo_cap_shield_aserai_infantary_c" shield_body_name="bo_shield_aserai_infantary_c" recalculate_body="false" mesh="AR_shield_infantry_zzu2" using_tableau="true" weight="4.7" appearance="5" Type="Shield" item_holsters="shield_round:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0,0.01">
+		<ItemComponent>
+			<Weapon weapon_class="LargeShield" body_armor="5" thrust_speed="82" thrust_damage="5" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="hand_shield" position="0.23, -0.02, -0.05" rotation="-20,40,-10" weapon_length="70" center_of_mass="0.0,0.065,0.05" hit_points="610" modifier_group="shield">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandSecondaryItemBone="true"/>
+	</Item>
+	<Item id="AR_shield_infantry_zzv" name="{=osa_ar_shield_infantry_zzv}Round Wicker Shield" body_name="bo_cap_aserai_shields_c" shield_body_name="bo_aserai_shields_d" recalculate_body="false" mesh="AR_shield_infantry_zzv" culture="Culture.khuzait" using_tableau="true" weight="4.7" appearance="1.1" Type="Shield" item_holsters="shield_kite:shield_2:shield_3:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0.1,0">
+		<ItemComponent>
+			<Weapon weapon_class="LargeShield" body_armor="2" thrust_speed="82" thrust_damage="5" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="hand_shield" position="0.19, -0.02, -0.05" rotation="-20,40,-10" weapon_length="120" center_of_mass="0.0,0.065,0.05" hit_points="480" modifier_group="shield">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandSecondaryItemBone="true"/>
+	</Item>
+	<Item id="AR_shield_infantry_zzv2" name="{=osa_ar_shield_infantry_zzv2}Round Timber Shield" body_name="bo_cap_aserai_shields_c" shield_body_name="bo_aserai_shields_d" recalculate_body="false" mesh="AR_shield_infantry_zzv2" culture="Culture.khuzait" using_tableau="true" weight="4.7" appearance="1.1" Type="Shield" item_holsters="shield_kite:shield_2:shield_3:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0.1,0">
+		<ItemComponent>
+			<Weapon weapon_class="LargeShield" body_armor="2" thrust_speed="82" thrust_damage="5" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="hand_shield" position="0.19, -0.02, -0.05" rotation="-20,40,-10" weapon_length="120" center_of_mass="0.0,0.065,0.05" hit_points="480" modifier_group="shield">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandSecondaryItemBone="true"/>
+	</Item>
+	<Item id="AR_shield_infantry_zzw" name="{=osa_ar_shield_infantry_zzw}Rimmed Round Wicker Shield" using_tableau="true" body_name="bo_cap_aserai_shields_d" shield_body_name="bo_aserai_shields_c" recalculate_body="false" mesh="AR_shield_infantry_zzw" culture="Culture.khuzait" weight="3.2" appearance="1" Type="Shield" item_holsters="shield_kite:shield_2:shield_3:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0.1,0">
+		<ItemComponent>
+			<Weapon weapon_class="SmallShield" body_armor="3" thrust_speed="82" thrust_damage="8" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="shield" position="0.19, -0.02, -0.05" rotation="-20,40,-10" weapon_length="70" center_of_mass="0.0,0.065,0.05" hit_points="500">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandSecondaryItemBone="true"/>
+	</Item>
+	<Item id="AR_shield_infantry_zzw2" name="{=osa_ar_shield_infantry_zzw2}Rimmed Round Timber Shield" using_tableau="true" body_name="bo_cap_aserai_shields_d" shield_body_name="bo_aserai_shields_c" recalculate_body="false" mesh="AR_shield_infantry_zzw2" culture="Culture.khuzait" weight="3.2" appearance="1" Type="Shield" item_holsters="shield_kite:shield_2:shield_3:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0.1,0">
+		<ItemComponent>
+			<Weapon weapon_class="SmallShield" body_armor="3" thrust_speed="82" thrust_damage="8" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="shield" position="0.19, -0.02, -0.05" rotation="-20,40,-10" weapon_length="70" center_of_mass="0.0,0.065,0.05" hit_points="500">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandSecondaryItemBone="true"/>
+	</Item>
+	<Item id="AR_shield_infantry_zzx" name="{=osa_ar_shield_infantry_zzx}Timber Tower Shield" body_name="bo_cap_shield_khuzait_infantary_a" shield_body_name="bo_shield_khuzait_infantary_a" recalculate_body="false" mesh="AR_shield_infantry_zzx" using_tableau="true" weight="4.7" appearance="1.1" Type="Shield" item_holsters="shield_round:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0.1,0">
+		<ItemComponent>
+			<Weapon weapon_class="LargeShield" body_armor="1" thrust_speed="82" thrust_damage="5" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="hand_shield" position="0.30, -0.02, -0.05" rotation="-20,40,-10" weapon_length="90" center_of_mass="0.0,0.065,0.05" hit_points="420" modifier_group="shield">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandSecondaryItemBone="true"/>
+	</Item>
+	<Item id="AR_shield_infantry_zzx3" name="{=osa_ar_shield_infantry_zzx3}Wicker Tower Shield" body_name="bo_cap_shield_khuzait_infantary_a" shield_body_name="bo_shield_khuzait_infantary_a" recalculate_body="false" mesh="AR_shield_infantry_zzx3" using_tableau="true" weight="4.7" appearance="1.1" Type="Shield" item_holsters="shield_round:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0.1,0">
+		<ItemComponent>
+			<Weapon weapon_class="LargeShield" body_armor="1" thrust_speed="82" thrust_damage="5" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="hand_shield" position="0.30, -0.02, -0.05" rotation="-20,40,-10" weapon_length="90" center_of_mass="0.0,0.065,0.05" hit_points="420" modifier_group="shield">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandSecondaryItemBone="true"/>
+	</Item>
+	<Item id="AR_shield_infantry_zzy" name="{=osa_ar_shield_infantry_zzy}Iron Rimmed Timber Tower Shield" body_name="bo_cap_shield_khuzait_infantary_a" shield_body_name="bo_shield_khuzait_infantary_a" recalculate_body="false" mesh="AR_shield_infantry_zzy" using_tableau="true" weight="4.7" appearance="1.1" Type="Shield" item_holsters="shield_round:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0.1,0">
+		<ItemComponent>
+			<Weapon weapon_class="LargeShield" body_armor="2" thrust_speed="82" thrust_damage="5" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="hand_shield" position="0.30, -0.02, -0.05" rotation="-20,40,-10" weapon_length="90" center_of_mass="0.0,0.065,0.05" hit_points="510" modifier_group="shield">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandSecondaryItemBone="true"/>
+	</Item>
+	<Item id="AR_shield_infantry_zzy2" name="{=osa_ar_shield_infantry_zzy2}Brass Rimmed Timber Tower Shield" body_name="bo_cap_shield_khuzait_infantary_a" shield_body_name="bo_shield_khuzait_infantary_a" recalculate_body="false" mesh="AR_shield_infantry_zzy2" using_tableau="true" weight="4.7" appearance="1.1" Type="Shield" item_holsters="shield_round:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0.1,0">
+		<ItemComponent>
+			<Weapon weapon_class="LargeShield" body_armor="2" thrust_speed="82" thrust_damage="5" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="hand_shield" position="0.30, -0.02, -0.05" rotation="-20,40,-10" weapon_length="90" center_of_mass="0.0,0.065,0.05" hit_points="510" modifier_group="shield">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandSecondaryItemBone="true"/>
+	</Item>
+	<Item id="AR_shield_infantry_zzy3" name="{=osa_ar_shield_infantry_zzy3}Iron Rimmed Wicker Tower Shield" body_name="bo_cap_shield_khuzait_infantary_a" shield_body_name="bo_shield_khuzait_infantary_a" recalculate_body="false" mesh="AR_shield_infantry_zzy3" using_tableau="true" weight="4.7" appearance="1.1" Type="Shield" item_holsters="shield_round:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0.1,0">
+		<ItemComponent>
+			<Weapon weapon_class="LargeShield" body_armor="2" thrust_speed="82" thrust_damage="5" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="hand_shield" position="0.30, -0.02, -0.05" rotation="-20,40,-10" weapon_length="90" center_of_mass="0.0,0.065,0.05" hit_points="510" modifier_group="shield">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandSecondaryItemBone="true"/>
+	</Item>
+	<Item id="AR_shield_infantry_zzy4" name="{=osa_ar_shield_infantry_zzy4}Brass Rimmed Wicker Tower Shield" body_name="bo_cap_shield_khuzait_infantary_a" shield_body_name="bo_shield_khuzait_infantary_a" recalculate_body="false" mesh="AR_shield_infantry_zzy4" using_tableau="true" weight="4.7" appearance="1.1" Type="Shield" item_holsters="shield_round:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0.1,0">
+		<ItemComponent>
+			<Weapon weapon_class="LargeShield" body_armor="2" thrust_speed="82" thrust_damage="5" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="hand_shield" position="0.30, -0.02, -0.05" rotation="-20,40,-10" weapon_length="90" center_of_mass="0.0,0.065,0.05" hit_points="510" modifier_group="shield">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandSecondaryItemBone="true"/>
+	</Item>
+	<Item id="AR_shield_infantry_zzz" name="{=osa_ar_shield_infantry_zzz}Iron Reinforced Timber Tower Shield" body_name="bo_cap_shield_khuzait_infantary_a" shield_body_name="bo_shield_khuzait_infantary_a" recalculate_body="false" mesh="AR_shield_infantry_zzz" using_tableau="true" weight="4.7" appearance="1.1" Type="Shield" item_holsters="shield_round:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0.1,0">
+		<ItemComponent>
+			<Weapon weapon_class="LargeShield" body_armor="2" thrust_speed="82" thrust_damage="5" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="hand_shield" position="0.30, -0.02, -0.05" rotation="-20,40,-10" weapon_length="90" center_of_mass="0.0,0.065,0.05" hit_points="610" modifier_group="shield">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandSecondaryItemBone="true"/>
+	</Item>
+	<Item id="AR_shield_infantry_zzz2" name="{=osa_ar_shield_infantry_zzz2}Brass Reinforced Timber Tower Shield" body_name="bo_cap_shield_khuzait_infantary_a" shield_body_name="bo_shield_khuzait_infantary_a" recalculate_body="false" mesh="AR_shield_infantry_zzz2" using_tableau="true" weight="4.7" appearance="1.1" Type="Shield" item_holsters="shield_round:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0.1,0">
+		<ItemComponent>
+			<Weapon weapon_class="LargeShield" body_armor="2" thrust_speed="82" thrust_damage="5" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="hand_shield" position="0.30, -0.02, -0.05" rotation="-20,40,-10" weapon_length="90" center_of_mass="0.0,0.065,0.05" hit_points="610" modifier_group="shield">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandSecondaryItemBone="true"/>
+	</Item>
+	<Item id="AR_shield_infantry_zzz3" name="{=osa_ar_shield_infantry_zzz3}Iron Reinforced Wicker Tower Shield" body_name="bo_cap_shield_khuzait_infantary_a" shield_body_name="bo_shield_khuzait_infantary_a" recalculate_body="false" mesh="AR_shield_infantry_zzz3" using_tableau="true" weight="4.7" appearance="1.1" Type="Shield" item_holsters="shield_round:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0.1,0">
+		<ItemComponent>
+			<Weapon weapon_class="LargeShield" body_armor="2" thrust_speed="82" thrust_damage="5" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="hand_shield" position="0.30, -0.02, -0.05" rotation="-20,40,-10" weapon_length="90" center_of_mass="0.0,0.065,0.05" hit_points="610" modifier_group="shield">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandSecondaryItemBone="true"/>
+	</Item>
+	<Item id="AR_shield_infantry_zzz4" name="{=osa_ar_shield_infantry_zzz4}Brass Reinforced Wicker Tower Shield" body_name="bo_cap_shield_khuzait_infantary_a" shield_body_name="bo_shield_khuzait_infantary_a" recalculate_body="false" mesh="AR_shield_infantry_zzz4" using_tableau="true" weight="4.7" appearance="1.1" Type="Shield" item_holsters="shield_round:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0.1,0">
+		<ItemComponent>
+			<Weapon weapon_class="LargeShield" body_armor="2" thrust_speed="82" thrust_damage="5" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="hand_shield" position="0.30, -0.02, -0.05" rotation="-20,40,-10" weapon_length="90" center_of_mass="0.0,0.065,0.05" hit_points="610" modifier_group="shield">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandSecondaryItemBone="true"/>
+	</Item>
+	<Item id="AR_shield_infantry_zzza" name="{=osa_ar_shield_infantry_zzza}Crude Ropebound Shield" body_name="bo_cap_nord_shield_tier_2_d" shield_body_name="bo_nord_shield_tier_2_d" recalculate_body="false" mesh="AR_shield_infantry_zzza" culture="Culture.nord" using_tableau="false" weight="4.0" difficulty="0" appearance="1" Type="Shield" item_holsters="shield_round:shield_4" has_lower_holster_priority="true" holster_position_shift="0,0,0.02">
+		<ItemComponent>
+			<Weapon weapon_class="LargeShield" body_armor="4" thrust_speed="84" thrust_damage="8" thrust_damage_type="Blunt" speed_rating="85" physics_material="wood_shield" item_usage="hand_shield" position="0.0, 0.0, 0.0" rotation="-94.30,-51.50,18.20" weapon_length="70" center_of_mass="0, 0, 0" hit_points="440" modifier_group="shield">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true"/>
+	</Item>
+	<Item id="AR_shield_infantry_zzzb" name="{=osa_ar_shield_infantry_zzzb}Timber Round Buckler" using_tableau="true" body_name="bo_cap_battania_targe_b" shield_body_name="bo_battania_targe_b" recalculate_body="false" mesh="AR_shield_infantry_zzzb" culture="Culture.nord" weight="2.5" appearance="1.1" Type="Shield" item_holsters="shield_kite:shield_2:shield_3:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0.0,0">
+		<ItemComponent>
+			<Weapon weapon_class="LargeShield" body_armor="4" thrust_speed="82" thrust_damage="8" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="shield" position="0.02,-0.05, 0.02" rotation="3.70,9.50,36.40" weapon_length="70" center_of_mass="-0.0, 0.12, 0.1" hit_points="440">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandSecondaryItemBone="true"/>
+	</Item>
+	<Item id="AR_shield_infantry_zzzc" name="{=osa_ar_shield_infantry_zzzc}Bound Round Buckler" using_tableau="true" body_name="bo_cap_battania_targe_b" shield_body_name="bo_battania_targe_b" recalculate_body="false" mesh="AR_shield_infantry_zzzc" culture="Culture.nord" weight="2.5" appearance="1.1" Type="Shield" item_holsters="shield_kite:shield_2:shield_3:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0.0,0">
+		<ItemComponent>
+			<Weapon weapon_class="LargeShield" body_armor="4" thrust_speed="82" thrust_damage="8" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="shield" position="0.02,-0.05, 0.02" rotation="3.70,9.50,36.40" weapon_length="70" center_of_mass="-0.0, 0.12, 0.1" hit_points="500">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandSecondaryItemBone="true"/>
+	</Item>
+	<Item id="AR_shield_infantry_zzzd" name="{=osa_ar_shield_infantry_zzzd}Reinforced Round Buckler" using_tableau="true" body_name="bo_cap_battania_targe_b" shield_body_name="bo_battania_targe_b" recalculate_body="false" mesh="AR_shield_infantry_zzzd" culture="Culture.nord" weight="2.5" appearance="1.1" Type="Shield" item_holsters="shield_kite:shield_2:shield_3:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0.0,0">
+		<ItemComponent>
+			<Weapon weapon_class="LargeShield" body_armor="4" thrust_speed="82" thrust_damage="8" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="shield" position="0.02,-0.05, 0.02" rotation="3.70,9.50,36.40" weapon_length="70" center_of_mass="-0.0, 0.12, 0.1" hit_points="580">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandSecondaryItemBone="true"/>
+	</Item>
+	<Item id="AR_shield_infantry_zzze" name="{=osa_ar_shield_infantry_zzze}Highland Buckler" using_tableau="true" body_name="bo_cap_battania_targe_b" shield_body_name="bo_battania_targe_b" recalculate_body="false" mesh="AR_shield_infantry_zzze" culture="Culture.battania" weight="2.5" appearance="1.1" Type="Shield" item_holsters="shield_kite:shield_2:shield_3:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0.0,0">
+		<ItemComponent>
+			<Weapon weapon_class="LargeShield" body_armor="4" thrust_speed="82" thrust_damage="8" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="shield" position="0.02,-0.05, 0.02" rotation="3.70,9.50,36.40" weapon_length="70" center_of_mass="-0.0, 0.12, 0.1" hit_points="500">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandSecondaryItemBone="true"/>
+	</Item>
+	<Item id="AR_shield_infantry_zzzf" name="{=osa_ar_shield_infantry_zzzf}Reinforced Highland Buckler" using_tableau="true" body_name="bo_cap_battania_targe_b" shield_body_name="bo_battania_targe_b" recalculate_body="false" mesh="AR_shield_infantry_zzzf" culture="Culture.battania" weight="2.5" appearance="1.1" Type="Shield" item_holsters="shield_kite:shield_2:shield_3:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0.0,0">
+		<ItemComponent>
+			<Weapon weapon_class="LargeShield" body_armor="4" thrust_speed="82" thrust_damage="8" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="shield" position="0.02,-0.05, 0.02" rotation="3.70,9.50,36.40" weapon_length="70" center_of_mass="-0.0, 0.12, 0.1" hit_points="580">
+				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags WoodenParry="true" HeldInOffHand="true" ForceAttachOffHandSecondaryItemBone="true"/>
+	</Item>
+	<Item id="AR_shield_infantry_zzzg" name="{=osa_ar_shield_infantry_zzzg}Decorated Highland Buckler" using_tableau="true" body_name="bo_cap_battania_targe_b" shield_body_name="bo_battania_targe_b" recalculate_body="false" mesh="AR_shield_infantry_zzzg" culture="Culture.battania" weight="2.5" appearance="1.1" Type="Shield" item_holsters="shield_kite:shield_2:shield_3:shield_4" has_lower_holster_priority="true" holster_position_shift="0.0,0.0,0">
+		<ItemComponent>
+			<Weapon weapon_class="LargeShield" body_armor="4" thrust_speed="82" thrust_damage="8" thrust_damage_type="Blunt" speed_rating="82" physics_material="wood_shield" item_usage="shield" position="0.02,-0.05, 0.02" rotation="3.70,9.50,36.40" weapon_length="70" center_of_mass="-0.0, 0.12, 0.1" hit_points="610">
 				<WeaponFlags CanBlockRanged="true" HasHitPoints="true"/>
 			</Weapon>
 		</ItemComponent>
